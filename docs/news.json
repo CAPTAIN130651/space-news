@@ -1,17 +1,77 @@
 {
-  "updated_at": "2026-11-28T04:16:57+00:00",
+  "updated_at": "2026-11-29T03:18:28+00:00",
   "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Long March 6A | Yaogan 50-04",
-    "net": "2026-11-27T13:05:00Z",
+    "name": "Long March 6C | Unknown Payload",
+    "net": "2026-11-29T03:50:00Z",
     "provider": "China Aerospace Science and Technology Corporation",
     "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "status": "Success"
+    "status": "Go"
   },
   "stories": [
     {
-      "title_th": "รัฐบาลทั่วโลกทุ่มงบกว่า 71.8 หมื่นล้านดอลลาร์ด้านความมั่นคงอวกาศ",
-      "summary_th": "รายงานจาก Novaspace เผยว่ารัฐบาลทั่วโลกได้ลงทุนประมาณ 71.8 พันล้านดอลลาร์ในกิจกรรมด้านการป้องกันและความมั่นคงอวกาศในปี 2025 สะท้อนถึงการเร่งตัวขึ้นของการทหารในอวกาศ",
+      "title_th": "SpaceX เตรียมปล่อยจรวด Falcon 9 ส่งยาน Cygnus สู่ ISS",
+      "summary_th": "SpaceX มีกำหนดใช้จรวด Falcon 9 ปล่อยยานอวกาศ Cygnus XL ในภารกิจ CRS NG-25 เพื่อส่งเสบียงไปยังสถานีอวกาศ ISS การปล่อยยานจะจัดขึ้นจากฐานทัพอวกาศ Cape Canaveral ในวันที่ 29 พฤศจิกายนนี้",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
+      "published_at": "2026-11-28T21:44:33Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เตรียมส่งดาวเทียมให้กองทัพอวกาศสหรัฐฯ ในภารกิจ USSF-380",
+      "summary_th": "จรวด Falcon 9 เตรียมทะยานขึ้นจากฐานทัพอวกาศ Vandenberg เพื่อส่งดาวเทียมสำหรับเครือข่ายข้อมูลของ U.S. Space Force ในภารกิจ USSF-380 ซึ่งนับเป็นเที่ยวบินที่ 7 ที่สนับสนุนกลุ่มดาวเทียมนี้",
+      "category": "ดาวเทียม",
+      "title_en": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
+      "published_at": "2026-11-28T14:05:09Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/"
+        }
+      ]
+    },
+    {
+      "title_th": "Rocket Lab ปล่อยจรวด Electron สร้างสถิติใหม่สำเร็จ",
+      "summary_th": "ภารกิจ 'Night Owls Never Sleep' ของ Rocket Lab ประสบความสำเร็จในการปล่อยดาวเทียมเรดาร์สังเคราะห์ภาพพื้นผิวโลกให้กับบริษัท Synspective ของญี่ปุ่น ซึ่งถือเป็นหมุดหมายสถิติใหม่สำหรับจรวดขนาดเล็ก",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Rocket Lab Electron launch marks new record for small-lift rocket",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
+      "published_at": "2026-11-28T10:11:47Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/"
+        }
+      ]
+    },
+    {
+      "title_th": "HyImpulse ทดสอบระบบขับเคลื่อนจรวด SL1 สำเร็จครั้งแรก",
+      "summary_th": "บริษัท HyImpulse จากเยอรมนีประสบความสำเร็จในการทดสอบการจุดระเบิดจริงครั้งแรกของเครื่องยนต์จรวดไฮบริด HyPLOX-90 พร้อมระบบควบคุมทิศทางแรงขับ นับเป็นก้าวสำคัญในการพัฒนาจรวดส่งสู่วงโคจร SL1",
+      "category": "จรวดและการปล่อย",
+      "title_en": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/HyImpulse-Completes-First-Hot-Fire-Test-with-SL1-Thrust-Vector-Control-System.webp",
+      "published_at": "2026-11-28T06:00:22Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/"
+        }
+      ]
+    },
+    {
+      "title_th": "รัฐบาลทั่วโลกทุ่มงบ 7.18 หมื่นล้านดอลลาร์ ด้านความมั่นคงอวกาศ",
+      "summary_th": "รายงานจาก Novaspace ระบุว่าในปี 2025 รัฐบาลทั่วโลกได้ลงทุนประมาณ 7.18 หมื่นล้านดอลลาร์ในกิจกรรมด้านการป้องกันและความมั่นคงอวกาศ สะท้อนถึงการทหารในอวกาศที่เร่งตัวขึ้น",
       "category": "ธุรกิจอวกาศ",
       "title_en": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/novaspace-square.png?fit=1021%2C1024&ssl=1",
@@ -20,76 +80,6 @@
         {
           "name": "SpaceNews",
           "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
-        }
-      ]
-    },
-    {
-      "title_th": "นักบินอวกาศ NASA เยี่ยมชม VAB เตรียมพร้อมสำหรับภารกิจ Artemis III",
-      "summary_th": "Andre Douglas นักบินอวกาศและผู้เชี่ยวชาญภารกิจ Artemis III ได้เดินทางไปเยี่ยมชมชิ้นส่วนทดสอบเครื่องยนต์ RS-25 ภายใน Vehicle Assembly Building ที่ Kennedy Space Center ของ NASA ในรัฐฟลอริดา เพื่อเตรียมความพร้อมสำหรับจรวด SLS",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Artemis III Astronaut Andre Douglas Visits VAB",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/ksc-20261117-ph-kls02-0020orig.jpg",
-      "published_at": "2026-11-27T15:01:00Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/"
-        }
-      ]
-    },
-    {
-      "title_th": "บูสเตอร์ Nova Pathfinder ของ Stoke Space ถึง SLC-14 แล้ว",
-      "summary_th": "บูสเตอร์ Nova Pathfinder ของ Stoke Space ได้เดินทางมาถึง SLC-14 แล้ว เพื่อเตรียมความพร้อมสำหรับการเปิดตัวครั้งแรกในช่วงต้นปี 2027",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/23529451-6CE1-4D52-97E8-7B3632FF058C.jpeg",
-      "published_at": "2026-11-27T14:52:40Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/11/stoke-nova-booster-slc-14-2027-debut/"
-        }
-      ]
-    },
-    {
-      "title_th": "พนักงาน ArianeGroup เกือบ 650 คนในเบรเมนผันตัวประท้วง",
-      "summary_th": "พนักงานเกือบ 650 คนของ ArianeGroup ในเมืองเบรเมน ประเทศเยอรมนี ได้เข้าร่วมการประท้วงเป็นเวลา 24 ชั่วโมง โดยโรงงานแห่งนี้มีหน้าที่รับผิดชอบในการผลิตท่อนบนของจรวด Ariane 6",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Hundreds of ArianeGroup Workers Strike in Bremen",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
-      "published_at": "2026-11-27T14:32:07Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เตรียมส่งการทดลองปลูกพืชในอวกาศไปกับภารกิจ NG-25",
-      "summary_th": "การทดลองระบบผลิตผลผลิตพืชในอวกาศแห่งแรกของ NASA จะเดินทางไปยังสถานีอวกาศนานาชาติบนยานของ Northrop Grumman ในภารกิจเติมเสบียงเชิงพาณิชย์ครั้งที่ 25 เพื่อพัฒนาการวิจัยที่เป็นประโยชน์ต่อมนุษยชาติ",
-      "category": "สถานีอวกาศ",
-      "title_en": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-      "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-      "published_at": "2026-11-27T14:22:00Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
-        }
-      ]
-    },
-    {
-      "title_th": "FCC อนุญาตให้ SpaceX ปล่อยดาวเทียม Starmind AI สูงสุด 1 ล้านดวง",
-      "summary_th": "Federal Communications Commission ได้ให้การอนุมัติแก่ SpaceX ในการ部署กลุ่มดาวเทียม Starmind AI สูงสุดถึง 1 ล้านดวงภายในปี 2040",
-      "category": "ดาวเทียม",
-      "title_en": "FCC authorizes SpaceX to deploy up to 1 million Starmind AI satellites by 2040",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-26-22-31-56-812.jpg",
-      "published_at": "2026-11-26T22:40:55Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/11/fcc-authorizes-spacex-1-million-starmind-2040/"
         }
       ]
     }
