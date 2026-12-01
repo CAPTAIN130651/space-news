@@ -1,85 +1,113 @@
 {
-  "updated_at": "2026-11-29T03:18:28+00:00",
+  "updated_at": "2026-12-01T11:13:40+00:00",
   "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Long March 6C | Unknown Payload",
-    "net": "2026-11-29T03:50:00Z",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
-    "status": "Go"
+    "name": "Kinetica 1 | Tiangang Group 01",
+    "net": "2026-12-01T01:49:00Z",
+    "provider": "CAS Space",
+    "location": "Haiyang Oriental Spaceport",
+    "status": "Success"
   },
   "stories": [
     {
-      "title_th": "SpaceX เตรียมปล่อยจรวด Falcon 9 ส่งยาน Cygnus สู่ ISS",
-      "summary_th": "SpaceX มีกำหนดใช้จรวด Falcon 9 ปล่อยยานอวกาศ Cygnus XL ในภารกิจ CRS NG-25 เพื่อส่งเสบียงไปยังสถานีอวกาศ ISS การปล่อยยานจะจัดขึ้นจากฐานทัพอวกาศ Cape Canaveral ในวันที่ 29 พฤศจิกายนนี้",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
-      "published_at": "2026-11-28T21:44:33Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/"
-        },
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
-        }
-      ]
-    },
-    {
-      "title_th": "SpaceX เตรียมส่งดาวเทียมให้กองทัพอวกาศสหรัฐฯ ในภารกิจ USSF-380",
-      "summary_th": "จรวด Falcon 9 เตรียมทะยานขึ้นจากฐานทัพอวกาศ Vandenberg เพื่อส่งดาวเทียมสำหรับเครือข่ายข้อมูลของ U.S. Space Force ในภารกิจ USSF-380 ซึ่งนับเป็นเที่ยวบินที่ 7 ที่สนับสนุนกลุ่มดาวเทียมนี้",
-      "category": "ดาวเทียม",
-      "title_en": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
-      "published_at": "2026-11-28T14:05:09Z",
-      "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/"
-        }
-      ]
-    },
-    {
-      "title_th": "Rocket Lab ปล่อยจรวด Electron สร้างสถิติใหม่สำเร็จ",
-      "summary_th": "ภารกิจ 'Night Owls Never Sleep' ของ Rocket Lab ประสบความสำเร็จในการปล่อยดาวเทียมเรดาร์สังเคราะห์ภาพพื้นผิวโลกให้กับบริษัท Synspective ของญี่ปุ่น ซึ่งถือเป็นหมุดหมายสถิติใหม่สำหรับจรวดขนาดเล็ก",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Rocket Lab Electron launch marks new record for small-lift rocket",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
-      "published_at": "2026-11-28T10:11:47Z",
-      "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/"
-        }
-      ]
-    },
-    {
-      "title_th": "HyImpulse ทดสอบระบบขับเคลื่อนจรวด SL1 สำเร็จครั้งแรก",
-      "summary_th": "บริษัท HyImpulse จากเยอรมนีประสบความสำเร็จในการทดสอบการจุดระเบิดจริงครั้งแรกของเครื่องยนต์จรวดไฮบริด HyPLOX-90 พร้อมระบบควบคุมทิศทางแรงขับ นับเป็นก้าวสำคัญในการพัฒนาจรวดส่งสู่วงโคจร SL1",
-      "category": "จรวดและการปล่อย",
-      "title_en": "HyImpulse Completes First Hot-Fire Test with SL1 Thrust Vector Control System",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/HyImpulse-Completes-First-Hot-Fire-Test-with-SL1-Thrust-Vector-Control-System.webp",
-      "published_at": "2026-11-28T06:00:22Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/hyimpulse-completes-first-hot-fire-test-with-sl1-thrust-vector-control-system/"
-        }
-      ]
-    },
-    {
-      "title_th": "รัฐบาลทั่วโลกทุ่มงบ 7.18 หมื่นล้านดอลลาร์ ด้านความมั่นคงอวกาศ",
-      "summary_th": "รายงานจาก Novaspace ระบุว่าในปี 2025 รัฐบาลทั่วโลกได้ลงทุนประมาณ 7.18 หมื่นล้านดอลลาร์ในกิจกรรมด้านการป้องกันและความมั่นคงอวกาศ สะท้อนถึงการทหารในอวกาศที่เร่งตัวขึ้น",
+      "title_th": "Lockheed Martin Ventures ลงทุนใน Proteus Space",
+      "summary_th": "Lockheed Martin Ventures ได้ลงทุนใน Proteus Space เพื่อสนับสนุนการแปลงโฉมดิจิทัลสำหรับการวิศวกรรมยานอวกาศแบบกำหนดเองที่รวดเร็ว ขับเคลื่อนด้วย AI และระบบอัตโนมัติ",
       "category": "ธุรกิจอวกาศ",
-      "title_en": "Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/novaspace-square.png?fit=1021%2C1024&ssl=1",
-      "published_at": "2026-11-27T15:35:22Z",
+      "title_en": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
+      "published_at": "2026-12-01T11:00:00Z",
       "sources": [
         {
           "name": "SpaceNews",
-          "url": "https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/"
+          "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
+        }
+      ]
+    },
+    {
+      "title_th": "ภาพถ่ายดาราศาสตร์ APOD เผยภาพดาวเคราะห์น้อย Didymos และ Dimorphos",
+      "summary_th": "ภาพถ่ายทางดาราศาสตร์ประจำวัน (APOD) แสดงภาพของดาวเคราะห์น้อย Didymos และ Dimorphos หลังจากการพุ่งชน พร้อมคำอธิบายจากนักดาราศาสตร์มืออาชีพ",
+      "category": "ดาราศาสตร์",
+      "title_en": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+      "published_at": "2026-12-01T05:05:00Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/"
+        }
+      ]
+    },
+    {
+      "title_th": "พรีวิวการปล่อยจรวด Falcon 9 และจรวดจีนสัปดาห์นี้",
+      "summary_th": "สัปดาห์นี้มีกำหนดการปล่อยจรวดค่อนข้างน้อยในช่วงท้ายปี 2026 โดยมีทั้ง Falcon 9 และจรวดจากประเทศจีนที่มีกำหนดการบินในช่วงเวลานี้",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
+      "published_at": "2026-11-30T21:17:30Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/"
+        }
+      ]
+    },
+    {
+      "title_th": "กล้อง Hubble ศึกษาดาราจักร NGC 4394 ที่คล้ายทางช้างเผือก",
+      "summary_th": "กล้องโทรทรรศน์อวกาศ Hubble ของ NASA และ ESA เผยภาพดาราจักร NGC 4394 ที่มีคานดาราจักรเด่นชัด ซึ่งมีลักษณะใกล้เคียงกับกาแล็กซีทางช้างเผือกของเรา",
+      "category": "ดาราศาสตร์",
+      "title_en": "Hubble Studies Galaxy Similar to Milky Way",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg",
+      "published_at": "2026-11-30T16:16:57Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/"
+        }
+      ]
+    },
+    {
+      "title_th": "UARX Space ทดสอบเทคโนโลยี 10 รายการสำเร็จในเที่ยวบินแรก",
+      "summary_th": "ยานถ่ายโอนวงโคจรของบริษัท UARX Space จากสเปน ประสบความสำเร็จในการตรวจสอบและยืนยันการทำงานของส่วนประกอบและระบบที่พัฒนาขึ้นเอง 10 รายการในวงโคจร",
+      "category": "ดาวเทียม",
+      "title_en": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&ssl=1",
+      "published_at": "2026-11-30T14:00:00Z",
+      "sources": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/"
+        }
+      ]
+    },
+    {
+      "title_th": "Isar Aerospace เปิดตัวจรวดรีไซเคิล Spectrum Super Heavy",
+      "summary_th": "Isar Aerospace บริษัทผู้สร้างจรวดจากเยอรมนี เปิดตัวแผนการพัฒนา Spectrum Super Heavy จรวดขนส่งขนาดใหญ่พิเศษแบบใช้ซ้ำได้บางส่วน ความสูง 101 เมตร ซึ่งรองรับน้ำหนักบรรทุกได้ถึง 50 ตัน สู่วงโคจรต่ำของโลก โดยมีแผนปล่อยครั้งแรกในปี 2031",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791.jpg",
+      "published_at": "2026-11-30T13:04:28Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/"
+        },
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/"
+        }
+      ]
+    },
+    {
+      "title_th": "นักบินอวกาศคนแรกของปากีสถานเดินทางกลับโลก",
+      "summary_th": "นักบินอวกาศคนแรกของปากีสถานเดินทางกลับสู่โลกแล้ว หลังปฏิบัติภารกิจบนสถานีอวกาศ Tiangong ของจีน เป็นเวลา 5 วัน โดยเดินทางกลับพร้อมกับนักบินอวกาศจีน",
+      "category": "สถานีอวกาศ",
+      "title_en": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/Shenzhou-23-up-300x218.jpg",
+      "published_at": "2026-11-30T01:49:25Z",
+      "sources": [
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/"
         }
       ]
     }
