@@ -1,17 +1,31 @@
 {
-  "updated_at": "2026-12-02T17:52:32+00:00",
+  "updated_at": "2026-12-03T21:50:18+00:00",
   "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Kuaizhou 11 | DEAR-6 & DEAR-11",
-    "net": "2026-12-02T11:56:00Z",
-    "provider": "ExPace",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "name": "Soyuz 2.1b | 16 x Rassvet-3",
+    "net": "2026-12-03T04:00:00Z",
+    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
+    "location": "Plesetsk Cosmodrome, Russian Federation",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "BepiColombo เข้าสู่วงโคจรดาวพุธสำเร็จ",
-      "summary_th": "ยานอวกาศ BepiColombo สามารถเข้าสู่วงโคจรของดาวพุธได้สำเร็จ แม้ว่าการจุดเครื่องยนต์เพื่อเข้าสู่วงโคจรจะถูกลดทอนลงก็ตาม ทำให้ยานลำนี้กลายเป็นยานอวกาศลำดับที่สองในประวัติศาสตร์ที่ได้โคจรรอบดาวพุธ",
+      "title_th": "Europa Clipper บินโฉบโลกสำเร็จระหว่างเดินทางสู่ระบบดาวพฤหัสบดี",
+      "summary_th": "ภารกิจสำรวจดาวเคราะห์ Europa Clipper ของ NASA ซึ่งปล่อยตัวในเดือนตุลาคม 2024 ได้บินผ่านโลกสำเร็จระหว่างเดินทางมุ่งหน้าสู่ระบบดาวพฤหัสบดี",
+      "category": "สำรวจอวกาศ",
+      "title_en": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
+      "published_at": "2026-12-03T21:01:59Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"
+        }
+      ]
+    },
+    {
+      "title_th": "BepiColombo เข้าสู่วงโคจรดาวพุธได้สำเร็จ",
+      "summary_th": "ยานอวกาศ BepiColombo สามารถเข้าสู่วงโคจรของดาวพุธได้สำเร็จ กลายเป็นยานลำดับที่สองในประวัติศาสตร์ที่ทำภารกิจนี้ได้ ต่อจากยาน MESSENGER ของ NASA ในปี 2011",
       "category": "สำรวจอวกาศ",
       "title_en": "BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn",
       "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/bepicolombo-mercury-orbit-insertion-010-scaled.jpg",
@@ -24,8 +38,68 @@
       ]
     },
     {
-      "title_th": "โปรตุเกสเดินหน้าสร้างสนามบินอวกาศแห่งที่สอง",
-      "summary_th": "ประเทศโปรตุเกสดำเนินแผนการสร้างสิ่งอำนวยความสะดวกในการปล่อยจรวดมูลค่า 15 ล้านยูโรสำหรับกองทัพอากาศบนเกาะ Santa Maria แม้ว่าจะเผชิญเสียงคัดค้านจากบริษัทที่พัฒนาท่าอวกาศยานเชิงพาณิชย์บนเกาะเดียวกันก็ตาม",
+      "title_th": "สถานีอวกาศนานาชาติติดตั้งแผงโซลาร์เซลล์ iROSA ครบถ้วน",
+      "summary_th": "นักบินอวกาศบนสถานีอวกาศนานาชาติได้ติดตั้งแผงโซลาร์เซลล์ iROSA ชุดสุดท้ายเสร็จสิ้น ช่วยเพิ่มพลังงานไฟฟ้าสำหรับงานวิจัยและการปฏิบัติงานบนห้องทดลองในวงโคจรมากกว่า 160 กิโลวัตต์",
+      "category": "สถานีอวกาศ",
+      "title_en": "Astronaut Installs IROSA",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
+      "published_at": "2026-12-03T15:40:36Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
+        },
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"
+        }
+      ]
+    },
+    {
+      "title_th": "ยุโรปอาจต้องสร้างฐานปล่อย Ariane 6 แห่งที่สองเพื่อส่งมนุษย์",
+      "summary_th": "ESA อาจต้องก่อสร้างฐานปล่อยจรวด Ariane 6 แห่งที่สอง หากถูกเลือกใช้ในการนำพานักบินอวกาศยุโรปเข้าสู่วงโคจรภายในปี 2031 โดยมีมูลค่าประมาณ 9 พันยูโร",
+      "category": "จรวดและการปล่อย",
+      "title_en": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
+      "published_at": "2026-12-03T14:01:21Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"
+        }
+      ]
+    },
+    {
+      "title_th": "Latitude ย้ายจรวดขั้นที่สองของ Zephyr สู่แท่นทดสอบ",
+      "summary_th": "บริษัทสตาร์ทอัพด้านการปล่อยจรวดขนาดเล็กจากฝรั่งเศสอย่าง Latitude ได้ทำการเคลื่อนย้ายส่วนประกอบขั้นที่สองของจรวด Zephyr จากโรงงานไปยังแท่นทดสอบแล้ว",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Latitude advances Zephyr second stage from factory to test stand",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
+      "published_at": "2026-12-02T21:48:23Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"
+        }
+      ]
+    },
+    {
+      "title_th": "Terran Orbital ขยายเครือข่ายภาคพื้นดินด้วยเสาอากาศใหม่ในอิตาลี",
+      "summary_th": "Terran Orbital ประกาศว่าบริษัทย่อย Tyvak International ได้สนับสนุน MapSat ในการติดตั้งเสาอากาศ S-band และ X-band แห่งใหม่ เพื่อขยายขีดความสามารถของเครือข่ายในอิตาลี",
+      "category": "ดาวเทียม",
+      "title_en": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square1.png?fit=1024%2C1024&ssl=1",
+      "published_at": "2026-12-03T02:00:00Z",
+      "sources": [
+        {
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
+        }
+      ]
+    },
+    {
+      "title_th": "โปรตุเกสดันแผนสร้างสนามบินอวกาศแห่งที่สองบนเกาะซานตามาเรีย",
+      "summary_th": "โปรตุเกสเดินหน้าแผนการสร้างสิ่งอำนวยความสะดวกในการปล่อยจรวดมูลค่า 15 ล้านยูโรสำหรับกองทัพอากาศ บนเกาะซานตามาเรียในหมู่เกาะอะซอร์ส แม้จะเผชิญเสียงคัดค้านจากบริษัทพัฒนาอวกาศเชิงพาณิชย์",
       "category": "ธุรกิจอวกาศ",
       "title_en": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
       "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
@@ -38,86 +112,16 @@
       ]
     },
     {
-      "title_th": "Tyvak International ปิดภารกิจ LIDE ทดสอบ 5G สำเร็จ",
-      "summary_th": "Tyvak International ประสบความสำเร็จในการดำเนินภารกิจนาโนแซทเทิลไลต์ LIDE ซึ่งเป็นการสาธิตการสื่อสาร 5G แบบสองทางระหว่างภาคพื้นดินผ่านดาวเทียมในวงโคจรต่ำของโลก",
-      "category": "ดาวเทียม",
-      "title_en": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square.png?fit=1024%2C1024&ssl=1",
-      "published_at": "2026-12-02T04:08:48Z",
-      "sources": [
-        {
-          "name": "SpaceNews",
-          "url": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เปิดตัวโมเดลปัญญาประดิษฐ์สนับสนุนงานวิจัยการแพทย์",
-      "summary_th": "นักวิทยาศาสตร์ของ NASA ได้พัฒนา BridgeRNA ซึ่งเป็นโมเดลการเรียนรู้ของเครื่องแบบโอเพนซอร์สที่ฝึกฝนด้วยข้อมูลชีวภาพ เพื่อช่วยเปิดทางสำหรับการศึกษาที่จะปรับปรุงผลลัพธ์ด้านสุขภาพทั้งในอวกาศและบนโลก",
+      "title_th": "Lori Glaze หัวหน้าฝ่ายการบินอวกาศที่มีมนุษย์ควบคุมของ NASA ประกาศเกษียณ",
+      "summary_th": "Dr. Lori Glaze รองผู้บริหารฝ่ายภารกิจการบินอวกาศที่มีมนุษย์ควบคุมของ NASA เตรียมเกษียณอายุในวันที่ 31 ธันวาคมนี้ หลังปฏิบัติงานให้กับหน่วยงานมานานกว่า 19 ปี",
       "category": "สำรวจอวกาศ",
-      "title_en": "NASA Launches Foundation Model to Support Medical Research",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
-      "published_at": "2026-12-01T20:00:48Z",
+      "title_en": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
+      "published_at": "2026-12-03T21:14:28Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/"
-        }
-      ]
-    },
-    {
-      "title_th": "Isar Aerospace เปิดตัวแผนพัฒนาจรวดบรรทุกขนาดใหญ่แบบใช้ซ้ำได้",
-      "summary_th": "บริษัท Isar Aerospace จากเยอรมนีได้เปิดตัวแผนการสร้างจรวดบรรทุกของหนักแบบใช้ซ้ำได้ พร้อมกับการลงทุนด้านโครงสร้างพื้นฐานเพื่อรองรับการผลิตจรวดขนาดเล็ก Spectrum ที่เพิ่มขึ้น",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
-      "published_at": "2026-12-01T15:47:48Z",
-      "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/"
-        }
-      ]
-    },
-    {
-      "title_th": "ความคืบหน้าการสร้างและทดสอบ Starship V3 มุ่งสู่ความถี่สูง",
-      "summary_th": "สายการผลิต Starbase ของ SpaceX เดินหน้าทดสอบ Starship Version V3 อย่างต่อเนื่อง หลังจากดำเนินการบินไปแล้ว 4 ครั้ง ซึ่งแสดงให้เห็นถึงช่วงเวลาการผลิตและทดสอบที่มุ่งไปสู่ความถี่ที่รวดเร็วขึ้น",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Starship V3 build and test timelines point toward rapid cadence",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
-      "published_at": "2026-12-01T15:44:49Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/"
-        }
-      ]
-    },
-    {
-      "title_th": "สมาชิกสภาสวีเดนผลักดันส่งนักบินอวกาศไปดวงจันทร์ภายในปี 2036",
-      "summary_th": "สมาชิกสภาผู้แทนราษฎรจากพรรค Liberal Party ของสวีเดน 6 คน ได้ยื่นญัตติเรียกร้องให้รัฐสภากำหนดเป้าหมายระดับชาติในการส่งนักบินอวกาศชาวสวีเดนไป,ยังดวงจันทร์ภายในปี 2036",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Swedish-MPs-Want-to-Send-Astronaut-to-the-Moon-by-2036.webp",
-      "published_at": "2026-12-01T13:22:30Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/"
-        }
-      ]
-    },
-    {
-      "title_th": "Lockheed Martin Ventures ลงทุนใน Proteus Space พัฒนาวิศวกรรม AI",
-      "summary_th": "Proteus Space ประกาศว่า Lockheed Martin Ventures ได้เข้าร่วมลงทุนในบริษัทเพื่อสนับสนุนการเปลี่ยนแปลงทางดิจิทัลสำหรับงานวิศวกรรมยานอวกาศแบบกำหนดเองที่รวดเร็วและขับเคลื่อนด้วย AI",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
-      "published_at": "2026-12-01T11:00:00Z",
-      "sources": [
-        {
-          "name": "SpaceNews",
-          "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/"
+          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
         }
       ]
     }
