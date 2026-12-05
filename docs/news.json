@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-03T21:50:18+00:00",
-  "model": "gemini:gemini-flash-lite-latest",
+  "updated_at": "2026-12-05T03:51:27+00:00",
+  "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Soyuz 2.1b | 16 x Rassvet-3",
-    "net": "2026-12-03T04:00:00Z",
-    "provider": "Russian Federal Space Agency (ROSCOSMOS)",
-    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "name": "Falcon 9 Block 5 | CHORUS",
+    "net": "2026-12-04T12:55:00Z",
+    "provider": "SpaceX",
+    "location": "Cape Canaveral SFS, FL, USA",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "Europa Clipper บินโฉบโลกสำเร็จระหว่างเดินทางสู่ระบบดาวพฤหัสบดี",
-      "summary_th": "ภารกิจสำรวจดาวเคราะห์ Europa Clipper ของ NASA ซึ่งปล่อยตัวในเดือนตุลาคม 2024 ได้บินผ่านโลกสำเร็จระหว่างเดินทางมุ่งหน้าสู่ระบบดาวพฤหัสบดี",
+      "title_th": "SpaceX ส่งดาวเทียมเรดาร์ของแคนาดาขึ้นสู่วงโคจรสำเร็จ",
+      "summary_th": "จรวด Falcon 9 ของ SpaceX ได้ทะยานขึ้นจาก Cape Canaveral เพื่อส่งดาวเทียมสำรวจด้วยเรดาร์ของแคนาดา 2 ดวงเข้าสู่อวกาศ นอกจากนี้ยังได้นำส่งดาวเทียมแบบแชร์เที่ยวบินร่วมอีก 3 ดวงสำเร็จตามเป้าหมาย โดยใช้เวลาปฏิบัติภารกิจประมาณสองชั่วโมง",
+      "category": "จรวดและการปล่อย",
+      "title_en": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
+      "published_at": "2026-12-04T01:38:38Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
+        }
+      ]
+    },
+    {
+      "title_th": "Lori Glaze หัวหน้าฝ่ายการบินอวกาศมนุษย์ของ NASA เตรียมเกษียณ",
+      "summary_th": "NASA ประกาศว่า Dr. Lori Glaze ผู้บริหารฝ่ายภารกิจการบินอวกาศของมนุษย์จะเกษียณอายุในสิ้นเดือนธันวาคมนี้ หลังปฏิบัติงานให้กับองค์กรมายาวนานกว่า 19 ปี โดยเธอมีบทบาทสำคัญในการกำกับดูแลโครงการ Artemis และสถานีอวกาศนานาชาติ",
+      "category": "อื่นๆ",
+      "title_en": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
+      "published_at": "2026-12-03T21:14:28Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+        },
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/"
+        }
+      ]
+    },
+    {
+      "title_th": "ยาน Europa Clipper บินผ่านโลกสำเร็จ มุ่งหน้าสู่ระบบดาวพฤหัสบดี",
+      "summary_th": "ยาน Europa Clipper ของ NASA ซึ่งถูกปล่อยสู่อวกาศเมื่อเดือนตุลาคม 2024 ได้ทำการบินเฉียดผ่านโลกเรียบร้อยแล้ว การบินผ่านโลกครั้งนี้ช่วยส่งแรงเหวี่ยงให้ยานเดินทางต่อไปยังระบบดาวพฤหัสบดีเพื่อทำการสำรวจตามแผนงาน",
       "category": "สำรวจอวกาศ",
       "title_en": "Europa Clipper completes flyby of Earth on way to Jupiter system",
       "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
@@ -24,104 +60,72 @@
       ]
     },
     {
-      "title_th": "BepiColombo เข้าสู่วงโคจรดาวพุธได้สำเร็จ",
-      "summary_th": "ยานอวกาศ BepiColombo สามารถเข้าสู่วงโคจรของดาวพุธได้สำเร็จ กลายเป็นยานลำดับที่สองในประวัติศาสตร์ที่ทำภารกิจนี้ได้ ต่อจากยาน MESSENGER ของ NASA ในปี 2011",
+      "title_th": "นักบินอวกาศภารกิจ Artemis III ตรวจสอบความพร้อมยาน Orion",
+      "summary_th": "ทีมนักบินอวกาศของภารกิจ Artemis III จาก NASA และ ESA ได้ร่วมกันตรวจสอบแผงกระจกหน้าต่างของยาน Orion ทั้งนี้ในภารกิจจริง ลูกเรือจะต้องทำการทดสอบนัดพบและเชื่อมต่อยานครั้งสำคัญในอวกาศ",
       "category": "สำรวจอวกาศ",
-      "title_en": "BepiColumbo Orbits Mercury Despite Curtailed Insertion Burn",
-      "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/bepicolombo-mercury-orbit-insertion-010-scaled.jpg",
-      "published_at": "2026-12-02T13:47:29Z",
-      "sources": [
-        {
-          "name": "Space Scout",
-          "url": "https://www.spacescout.info/2026/12/bepicolumbo-orbits-mercury-despite-curtailed-insertion-burn/"
-        }
-      ]
-    },
-    {
-      "title_th": "สถานีอวกาศนานาชาติติดตั้งแผงโซลาร์เซลล์ iROSA ครบถ้วน",
-      "summary_th": "นักบินอวกาศบนสถานีอวกาศนานาชาติได้ติดตั้งแผงโซลาร์เซลล์ iROSA ชุดสุดท้ายเสร็จสิ้น ช่วยเพิ่มพลังงานไฟฟ้าสำหรับงานวิจัยและการปฏิบัติงานบนห้องทดลองในวงโคจรมากกว่า 160 กิโลวัตต์",
-      "category": "สถานีอวกาศ",
-      "title_en": "Astronaut Installs IROSA",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0262466-1orig.jpg",
-      "published_at": "2026-12-03T15:40:36Z",
+      "title_en": "Artemis III Crew Inspects Orion",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+      "published_at": "2026-12-04T17:19:39Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/astronaut-installs-irosa/"
-        },
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/iss-roundup-1126/"
+          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
         }
       ]
     },
     {
-      "title_th": "ยุโรปอาจต้องสร้างฐานปล่อย Ariane 6 แห่งที่สองเพื่อส่งมนุษย์",
-      "summary_th": "ESA อาจต้องก่อสร้างฐานปล่อยจรวด Ariane 6 แห่งที่สอง หากถูกเลือกใช้ในการนำพานักบินอวกาศยุโรปเข้าสู่วงโคจรภายในปี 2031 โดยมีมูลค่าประมาณ 9 พันยูโร",
-      "category": "จรวดและการปล่อย",
-      "title_en": "European Crew Launch Capability Could Require Second Ariane 6 Launch Pad",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/European-Crew-Launch-Capability-Could-Require-Second-Ariane-6-Launch-Pad.webp",
-      "published_at": "2026-12-03T14:01:21Z",
+      "title_th": "NASA จับมืออิตาลี เตรียมแถลงความคืบหน้าโครงการฐานบนดวงจันทร์",
+      "summary_th": "คณะผู้แทนของ NASA นำโดยผู้บริหาร Jared Isaacman เตรียมเข้าร่วมงาน Italian Space Day ที่จัดขึ้นโดยสถานเอกอัครราชทูตอิตาลีในกรุงวอชิงตัน งานดังกล่าวจัดขึ้นเพื่อแบ่งปันข้อมูลความคืบหน้าในการสร้างการอยู่อาศัยอย่างยั่งยืนบนพื้นผิวดวงจันทร์ร่วมกับพันธมิตรนานาชาติและภาคเอกชน",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA, Italy to Provide Update on Moon Base Plans",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+      "published_at": "2026-12-04T15:22:27Z",
       "sources": [
         {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/european-crew-launch-capability-could-require-second-ariane-6-launch-pad/"
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
         }
       ]
     },
     {
-      "title_th": "Latitude ย้ายจรวดขั้นที่สองของ Zephyr สู่แท่นทดสอบ",
-      "summary_th": "บริษัทสตาร์ทอัพด้านการปล่อยจรวดขนาดเล็กจากฝรั่งเศสอย่าง Latitude ได้ทำการเคลื่อนย้ายส่วนประกอบขั้นที่สองของจรวด Zephyr จากโรงงานไปยังแท่นทดสอบแล้ว",
+      "title_th": "SpaceX เตรียมทดสอบจุดเครื่องยนต์ Ship 43 และเตรียม Booster 24",
+      "summary_th": "หลังจากสิ้นสุดภารกิจ Flight 15 ไม่ถึงหนึ่งเดือน SpaceX มีกำหนดการทดสอบจุดเครื่องยนต์แบบอยู่กับที่ของยาน Ship 43 ในขณะเดียวกันก็มีการเตรียมความพร้อมของ Booster 24 เพื่อรองรับการดำเนินงานที่ศูนย์ KSC ต่อไป",
       "category": "จรวดและการปล่อย",
-      "title_en": "Latitude advances Zephyr second stage from factory to test stand",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/dd04be5f038188d1393b04857bad4c968fa3c65bb33c31942d808bbc76688369.jpg",
-      "published_at": "2026-12-02T21:48:23Z",
+      "title_en": "Ship 43 set for static fire as Booster 24 preps for KSC",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
+      "published_at": "2026-12-04T21:08:03Z",
       "sources": [
         {
           "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/latitude-advances-zephyr-second-stage-test/"
+          "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"
         }
       ]
     },
     {
-      "title_th": "Terran Orbital ขยายเครือข่ายภาคพื้นดินด้วยเสาอากาศใหม่ในอิตาลี",
-      "summary_th": "Terran Orbital ประกาศว่าบริษัทย่อย Tyvak International ได้สนับสนุน MapSat ในการติดตั้งเสาอากาศ S-band และ X-band แห่งใหม่ เพื่อขยายขีดความสามารถของเครือข่ายในอิตาลี",
+      "title_th": "สเปนมอบสัญญาภาพถ่ายดาวเทียมทหาร 2.48 ล้านยูโรให้ Hisdesat",
+      "summary_th": "กระทรวงกลาโหมของสเปนได้มอบสัญญาจัดซื้อภาพถ่ายดาวเทียมทางทหารมูลค่า 2.48 ล้านยูโรให้กับผู้ให้บริการดาวเทียม Hisdesat ข้อตกลงนี้ถือเป็นสัญญาลำดับแรกภายใต้กรอบงบประมาณรวม 7.44 ล้านยูโรที่ได้รับการอนุมัติเมื่อต้นเดือนตุลาคม",
       "category": "ดาวเทียม",
-      "title_en": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/TOLM-Logo-Vertical_Color-square1.png?fit=1024%2C1024&ssl=1",
-      "published_at": "2026-12-03T02:00:00Z",
-      "sources": [
-        {
-          "name": "SpaceNews",
-          "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
-        }
-      ]
-    },
-    {
-      "title_th": "โปรตุเกสดันแผนสร้างสนามบินอวกาศแห่งที่สองบนเกาะซานตามาเรีย",
-      "summary_th": "โปรตุเกสเดินหน้าแผนการสร้างสิ่งอำนวยความสะดวกในการปล่อยจรวดมูลค่า 15 ล้านยูโรสำหรับกองทัพอากาศ บนเกาะซานตามาเรียในหมู่เกาะอะซอร์ส แม้จะเผชิญเสียงคัดค้านจากบริษัทพัฒนาอวกาศเชิงพาณิชย์",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Portugal Moves Ahead With Plans for Second Launch Site on Santa Maria",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Portugal-Moves-Ahead-With-Plans-for-Second-Launch-Site-on-Santa-Maria.webp",
-      "published_at": "2026-12-02T15:39:52Z",
+      "title_en": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Spain-Awards-Hisdesat-E2.48-Million-Military-Satellite-Imagery-Contract.webp",
+      "published_at": "2026-12-04T15:04:15Z",
       "sources": [
         {
           "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/portugal-moves-ahead-with-plans-for-second-launch-site-on-santa-maria/"
+          "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/"
         }
       ]
     },
     {
-      "title_th": "Lori Glaze หัวหน้าฝ่ายการบินอวกาศที่มีมนุษย์ควบคุมของ NASA ประกาศเกษียณ",
-      "summary_th": "Dr. Lori Glaze รองผู้บริหารฝ่ายภารกิจการบินอวกาศที่มีมนุษย์ควบคุมของ NASA เตรียมเกษียณอายุในวันที่ 31 ธันวาคมนี้ หลังปฏิบัติงานให้กับหน่วยงานมานานกว่า 19 ปี",
+      "title_th": "NASA เผยข้อมูลอาสาสมัครติดตาม Artemis II ช่วยงานภารกิจอนาคตได้",
+      "summary_th": "NASA ได้วิเคราะห์ข้อมูลจากแคมเปญติดตามยานของกลุ่มอาสาสมัครในภารกิจ Artemis II ซึ่งแสดงให้เห็นว่าองค์กรต่างๆ ทั่วโลกสามารถช่วยติดตามยานอวกาศที่มีมนุษย์ควบคุมนอกวงโคจรโลกได้เป็นอย่างดี ข้อมูลนี้จะช่วยให้องค์กรนำไปพัฒนาขีดความสามารถในการเชื่อมต่อสื่อสารสำหรับภารกิจบนดวงจันทร์ในอนาคต",
       "category": "สำรวจอวกาศ",
-      "title_en": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
-      "published_at": "2026-12-03T21:14:28Z",
+      "title_en": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg",
+      "published_at": "2026-12-04T15:01:22Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
         }
       ]
     }
