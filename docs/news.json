@@ -1,26 +1,92 @@
 {
-  "updated_at": "2026-12-05T03:51:27+00:00",
+  "updated_at": "2026-12-06T03:30:16+00:00",
   "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Falcon 9 Block 5 | CHORUS",
-    "net": "2026-12-04T12:55:00Z",
+    "name": "Falcon 9 Block 5 | NROL-132",
+    "net": "2026-12-05T21:00:00Z",
     "provider": "SpaceX",
-    "location": "Cape Canaveral SFS, FL, USA",
+    "location": "Vandenberg SFB, CA, USA",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "SpaceX ส่งดาวเทียมเรดาร์ของแคนาดาขึ้นสู่วงโคจรสำเร็จ",
-      "summary_th": "จรวด Falcon 9 ของ SpaceX ได้ทะยานขึ้นจาก Cape Canaveral เพื่อส่งดาวเทียมสำรวจด้วยเรดาร์ของแคนาดา 2 ดวงเข้าสู่อวกาศ นอกจากนี้ยังได้นำส่งดาวเทียมแบบแชร์เที่ยวบินร่วมอีก 3 ดวงสำเร็จตามเป้าหมาย โดยใช้เวลาปฏิบัติภารกิจประมาณสองชั่วโมง",
+      "title_th": "SpaceX เตรียมปล่อยดาวเทียมสอดแนม NRO ภารกิจที่ 5 ของปี 2026",
+      "summary_th": "SpaceX เตรียมปล่อยดาวเทียมรวบรวมข่าวกรองสำหรับ NRO จากฐานปล่อย 4E ที่ Vandenberg Space Force Base ภารกิจนี้นับเป็นภารกิจที่ 5 ของปี 2026 ในการสนับสนุนกลุ่มดาวเทียมวงโคจรต่ำของ NRO",
       "category": "จรวดและการปล่อย",
-      "title_en": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
-      "published_at": "2026-12-04T01:38:38Z",
+      "title_en": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+      "published_at": "2026-12-05T18:44:12Z",
       "sources": [
         {
           "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/"
-        },
+          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+        }
+      ]
+    },
+    {
+      "title_th": "ESA เตรียมโยกงบ 260 ล้านยูโร เพื่อสนับสนุนโครงการสำรวจอวกาศใหม่",
+      "summary_th": "องค์การอวกาศยุโรป (ESA) เตรียมขอความเห็นชอบจากประเทศสมาชิกเพื่อโยกย้ายงบประมาณเดิม 260 ล้านยูโรไปสนับสนุนโครงการสำรวจชุดใหม่ เงินทุนดังกล่าวจะดึงมาจาก 3 โครงการสำรวจเดิมที่ได้รับผลกระทบจากการตัดสินใจของสหรัฐฯ",
+      "category": "สำรวจอวกาศ",
+      "title_en": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-New-Exploration-Projects.webp",
+      "published_at": "2026-12-05T06:00:50Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/"
+        }
+      ]
+    },
+    {
+      "title_th": "Blue Origin ทดสอบจุดเครื่องยนต์ New Glenn ท่อนสองบนแท่น B-2",
+      "summary_th": "Blue Origin ประสบความสำเร็จในการทดสอบการจุดเครื่องยนต์แบบ Hotfire ของจรวด New Glenn ท่อนสอง (GS2) เป็นครั้งแรก การทดสอบนี้จัดขึ้นบนแท่นทดสอบประวัติศาสตร์ B-2",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
+      "published_at": "2026-12-05T04:50:41Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"
+        }
+      ]
+    },
+    {
+      "title_th": "รายงานชี้ NASA Goddard ต้องสร้างวิสัยทัศน์และฟื้นฟูความเชื่อมั่น",
+      "summary_th": "รายงานฉบับใหม่จาก National Academies เรียกร้องให้ศูนย์การบินอวกาศ Goddard Space Flight Center ของ NASA เร่งฟื้นฟูความเชื่อมั่น โดยเน้นการสร้างวิสัยทัศน์และการบริหารจัดการหลังจากเผชิญปัญหาในช่วงสองปีที่ผ่านมา",
+      "category": "อื่นๆ",
+      "title_en": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
+      "published_at": "2026-12-05T03:05:15Z",
+      "sources": [
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/"
+        }
+      ]
+    },
+    {
+      "title_th": "ฉลองการทำงานกล้อง MARDI ของ Curiosity บนดาวอังคารกว่า 14 ปี",
+      "summary_th": "กล้อง Mars Descent Imager (MARDI) ใต้ท้องยาน Curiosity ยังคงทำงานต่อเนื่องหลังจากลงจอดที่หลุมอุกกาบาต Gale Crater มานานกว่า 14 ปี โดยเดิมทีกล้องตัวนี้ถูกออกแบบมาเพื่อบันทึกวิดีโอขณะร่อนลงสู่พื้นผิวเท่านั้น",
+      "category": "สำรวจอวกาศ",
+      "title_en": "Sols 5091-5096: The Little Camera That Could",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
+      "published_at": "2026-12-05T00:20:06Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX ปล่อยดาวเทียมเรดาร์แคนาดาพร้อมดาวเทียมร่วมรวม 5 ดวง",
+      "summary_th": "จรวด Falcon 9 ทะยานออกจากฐาน Space Launch Complex 40 ที่ Cape Canaveral เพื่อส่งดาวเทียมเรดาร์ของแคนาดา 2 ดวงขึ้นสู่อวกาศ นอกจากนี้ยังบรรทุกดาวเทียมขนาดเล็กร่วมเดินทางอีก 3 ดวง และปล่อยเข้าสู่วงโคจรได้ครบทั้งหมด",
+      "category": "จรวดและการปล่อย",
+      "title_en": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
+      "published_at": "2026-12-04T21:48:47Z",
+      "sources": [
         {
           "name": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
@@ -28,68 +94,8 @@
       ]
     },
     {
-      "title_th": "Lori Glaze หัวหน้าฝ่ายการบินอวกาศมนุษย์ของ NASA เตรียมเกษียณ",
-      "summary_th": "NASA ประกาศว่า Dr. Lori Glaze ผู้บริหารฝ่ายภารกิจการบินอวกาศของมนุษย์จะเกษียณอายุในสิ้นเดือนธันวาคมนี้ หลังปฏิบัติงานให้กับองค์กรมายาวนานกว่า 19 ปี โดยเธอมีบทบาทสำคัญในการกำกับดูแลโครงการ Artemis และสถานีอวกาศนานาชาติ",
-      "category": "อื่นๆ",
-      "title_en": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png",
-      "published_at": "2026-12-03T21:14:28Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
-        },
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/lori-glaze-nasas-head-of-human-spaceflight-to-retire/"
-        }
-      ]
-    },
-    {
-      "title_th": "ยาน Europa Clipper บินผ่านโลกสำเร็จ มุ่งหน้าสู่ระบบดาวพฤหัสบดี",
-      "summary_th": "ยาน Europa Clipper ของ NASA ซึ่งถูกปล่อยสู่อวกาศเมื่อเดือนตุลาคม 2024 ได้ทำการบินเฉียดผ่านโลกเรียบร้อยแล้ว การบินผ่านโลกครั้งนี้ช่วยส่งแรงเหวี่ยงให้ยานเดินทางต่อไปยังระบบดาวพฤหัสบดีเพื่อทำการสำรวจตามแผนงาน",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Europa Clipper completes flyby of Earth on way to Jupiter system",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/IMG_1326.jpeg",
-      "published_at": "2026-12-03T21:01:59Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"
-        }
-      ]
-    },
-    {
-      "title_th": "นักบินอวกาศภารกิจ Artemis III ตรวจสอบความพร้อมยาน Orion",
-      "summary_th": "ทีมนักบินอวกาศของภารกิจ Artemis III จาก NASA และ ESA ได้ร่วมกันตรวจสอบแผงกระจกหน้าต่างของยาน Orion ทั้งนี้ในภารกิจจริง ลูกเรือจะต้องทำการทดสอบนัดพบและเชื่อมต่อยานครั้งสำคัญในอวกาศ",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Artemis III Crew Inspects Orion",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-      "published_at": "2026-12-04T17:19:39Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA จับมืออิตาลี เตรียมแถลงความคืบหน้าโครงการฐานบนดวงจันทร์",
-      "summary_th": "คณะผู้แทนของ NASA นำโดยผู้บริหาร Jared Isaacman เตรียมเข้าร่วมงาน Italian Space Day ที่จัดขึ้นโดยสถานเอกอัครราชทูตอิตาลีในกรุงวอชิงตัน งานดังกล่าวจัดขึ้นเพื่อแบ่งปันข้อมูลความคืบหน้าในการสร้างการอยู่อาศัยอย่างยั่งยืนบนพื้นผิวดวงจันทร์ร่วมกับพันธมิตรนานาชาติและภาคเอกชน",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA, Italy to Provide Update on Moon Base Plans",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-      "published_at": "2026-12-04T15:22:27Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-        }
-      ]
-    },
-    {
-      "title_th": "SpaceX เตรียมทดสอบจุดเครื่องยนต์ Ship 43 และเตรียม Booster 24",
-      "summary_th": "หลังจากสิ้นสุดภารกิจ Flight 15 ไม่ถึงหนึ่งเดือน SpaceX มีกำหนดการทดสอบจุดเครื่องยนต์แบบอยู่กับที่ของยาน Ship 43 ในขณะเดียวกันก็มีการเตรียมความพร้อมของ Booster 24 เพื่อรองรับการดำเนินงานที่ศูนย์ KSC ต่อไป",
+      "title_th": "SpaceX เตรียมทดสอบ Ship 43 และขนย้าย Booster 24 ไป KSC",
+      "summary_th": "SpaceX มีกำหนดการทดสอบ Static Fire ยาน Ship 43 ในเวลาไม่ถึงหนึ่งเดือนหลังเที่ยวบิน Flight 15 ขณะเดียวกันก็กำลังเตรียมนำจรวด Booster 24 ไปยัง KSC",
       "category": "จรวดและการปล่อย",
       "title_en": "Ship 43 set for static fire as Booster 24 preps for KSC",
       "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
@@ -102,30 +108,16 @@
       ]
     },
     {
-      "title_th": "สเปนมอบสัญญาภาพถ่ายดาวเทียมทหาร 2.48 ล้านยูโรให้ Hisdesat",
-      "summary_th": "กระทรวงกลาโหมของสเปนได้มอบสัญญาจัดซื้อภาพถ่ายดาวเทียมทางทหารมูลค่า 2.48 ล้านยูโรให้กับผู้ให้บริการดาวเทียม Hisdesat ข้อตกลงนี้ถือเป็นสัญญาลำดับแรกภายใต้กรอบงบประมาณรวม 7.44 ล้านยูโรที่ได้รับการอนุมัติเมื่อต้นเดือนตุลาคม",
-      "category": "ดาวเทียม",
-      "title_en": "Spain Awards Hisdesat €2.48 Million Military Satellite Imagery Contract",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Spain-Awards-Hisdesat-E2.48-Million-Military-Satellite-Imagery-Contract.webp",
-      "published_at": "2026-12-04T15:04:15Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/spain-awards-hisdesat-e2-48-million-military-satellite-imagery-contract/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เผยข้อมูลอาสาสมัครติดตาม Artemis II ช่วยงานภารกิจอนาคตได้",
-      "summary_th": "NASA ได้วิเคราะห์ข้อมูลจากแคมเปญติดตามยานของกลุ่มอาสาสมัครในภารกิจ Artemis II ซึ่งแสดงให้เห็นว่าองค์กรต่างๆ ทั่วโลกสามารถช่วยติดตามยานอวกาศที่มีมนุษย์ควบคุมนอกวงโคจรโลกได้เป็นอย่างดี ข้อมูลนี้จะช่วยให้องค์กรนำไปพัฒนาขีดความสามารถในการเชื่อมต่อสื่อสารสำหรับภารกิจบนดวงจันทร์ในอนาคต",
+      "title_th": "ลูกเรือภารกิจ Artemis III ตรวจสอบยาน Orion เตรียมความพร้อม",
+      "summary_th": "นักบินอวกาศของ NASA และ ESA ตรวจสอบแผงหน้าต่างของยานอวกาศ Orion ก่อนเริ่มภารกิจ Artemis III โดยระหว่างภารกิจดังกล่าว ลูกเรือจะต้องทำการทดสอบนัดพบและเชื่อมต่อยานที่สำคัญในอวกาศ",
       "category": "สำรวจอวกาศ",
-      "title_en": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg",
-      "published_at": "2026-12-04T15:01:22Z",
+      "title_en": "Artemis III Crew Inspects Orion",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
+      "published_at": "2026-12-04T17:19:39Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
         }
       ]
     }
