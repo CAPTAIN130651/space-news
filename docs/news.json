@@ -1,18 +1,32 @@
 {
-  "updated_at": "2026-12-06T03:30:16+00:00",
-  "model": "gemini:gemini-flash-latest",
+  "updated_at": "2026-12-07T03:50:45+00:00",
+  "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Falcon 9 Block 5 | NROL-132",
-    "net": "2026-12-05T21:00:00Z",
+    "name": "Falcon 9 Block 5 | OneWeb 21",
+    "net": "2026-12-07T15:50:00Z",
     "provider": "SpaceX",
     "location": "Vandenberg SFB, CA, USA",
-    "status": "Success"
+    "status": "Go"
   },
   "stories": [
     {
-      "title_th": "SpaceX เตรียมปล่อยดาวเทียมสอดแนม NRO ภารกิจที่ 5 ของปี 2026",
-      "summary_th": "SpaceX เตรียมปล่อยดาวเทียมรวบรวมข่าวกรองสำหรับ NRO จากฐานปล่อย 4E ที่ Vandenberg Space Force Base ภารกิจนี้นับเป็นภารกิจที่ 5 ของปี 2026 ในการสนับสนุนกลุ่มดาวเทียมวงโคจรต่ำของ NRO",
+      "title_th": "DLR เลื่อนปล่อยจรวด ReFEx ไปเป็นพฤษภาคม 2027",
+      "summary_th": "หน่วยงานอวกาศเยอรมนี DLR ประกาศเลื่อนกำหนดการปล่อยจรวดทดสอบ Reusability Flight Experiment (ReFEx) ไปเป็นเดือนพฤษภาคม 2027 เนื่องจากการทดสอบรอบสุดท้ายยังคงดำเนินอยู่ การปล่อยเดิมทีเคยคาดว่าจะเกิดขึ้นก่อนสิ้นปี 2026",
       "category": "จรวดและการปล่อย",
+      "title_en": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
+      "published_at": "2026-12-06T06:00:31Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เตรียมปล่อยดาวเทียมข่าวกรองให้ NRO",
+      "summary_th": "SpaceX มีกำหนดปล่อยดาวเทียมรวบรวมข่าวกรองให้กับ NRO ซึ่งนับเป็นภารกิจที่ 5 ของปี 2026 ที่สนับสนุนกลุ่มดาวเทียมวงโคจรต่ำของโลก โดยการปล่อยจะจัดขึ้นที่ฐานทัพอวกาศ Vandenberg Space Force Base",
+      "category": "ดาวเทียม",
       "title_en": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
       "published_at": "2026-12-05T18:44:12Z",
@@ -20,104 +34,6 @@
         {
           "name": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
-        }
-      ]
-    },
-    {
-      "title_th": "ESA เตรียมโยกงบ 260 ล้านยูโร เพื่อสนับสนุนโครงการสำรวจอวกาศใหม่",
-      "summary_th": "องค์การอวกาศยุโรป (ESA) เตรียมขอความเห็นชอบจากประเทศสมาชิกเพื่อโยกย้ายงบประมาณเดิม 260 ล้านยูโรไปสนับสนุนโครงการสำรวจชุดใหม่ เงินทุนดังกล่าวจะดึงมาจาก 3 โครงการสำรวจเดิมที่ได้รับผลกระทบจากการตัดสินใจของสหรัฐฯ",
-      "category": "สำรวจอวกาศ",
-      "title_en": "ESA to Redirect €260M From Existing Programmes to Fund New Exploration Projects",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redirect-260M-Euros-From-Existing-Programmes-to-Fund-New-Exploration-Projects.webp",
-      "published_at": "2026-12-05T06:00:50Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/"
-        }
-      ]
-    },
-    {
-      "title_th": "Blue Origin ทดสอบจุดเครื่องยนต์ New Glenn ท่อนสองบนแท่น B-2",
-      "summary_th": "Blue Origin ประสบความสำเร็จในการทดสอบการจุดเครื่องยนต์แบบ Hotfire ของจรวด New Glenn ท่อนสอง (GS2) เป็นครั้งแรก การทดสอบนี้จัดขึ้นบนแท่นทดสอบประวัติศาสตร์ B-2",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Blue Origin fires up first New Glenn GS2 on historic B-2 stand",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-05-03-48-11-175.jpg",
-      "published_at": "2026-12-05T04:50:41Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/blue-origin-new-glenn-gs2-historic-b-2-stand/"
-        }
-      ]
-    },
-    {
-      "title_th": "รายงานชี้ NASA Goddard ต้องสร้างวิสัยทัศน์และฟื้นฟูความเชื่อมั่น",
-      "summary_th": "รายงานฉบับใหม่จาก National Academies เรียกร้องให้ศูนย์การบินอวกาศ Goddard Space Flight Center ของ NASA เร่งฟื้นฟูความเชื่อมั่น โดยเน้นการสร้างวิสัยทัศน์และการบริหารจัดการหลังจากเผชิญปัญหาในช่วงสองปีที่ผ่านมา",
-      "category": "อื่นๆ",
-      "title_en": "National Academies: NASA Goddard Needs A Vision, Trust Restored",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/goddard-rpt-slide-300x151.jpg",
-      "published_at": "2026-12-05T03:05:15Z",
-      "sources": [
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/national-academies-nasa-goddard-needs-a-vision-trust-restored/"
-        }
-      ]
-    },
-    {
-      "title_th": "ฉลองการทำงานกล้อง MARDI ของ Curiosity บนดาวอังคารกว่า 14 ปี",
-      "summary_th": "กล้อง Mars Descent Imager (MARDI) ใต้ท้องยาน Curiosity ยังคงทำงานต่อเนื่องหลังจากลงจอดที่หลุมอุกกาบาต Gale Crater มานานกว่า 14 ปี โดยเดิมทีกล้องตัวนี้ถูกออกแบบมาเพื่อบันทึกวิดีโอขณะร่อนลงสู่พื้นผิวเท่านั้น",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Sols 5091-5096: The Little Camera That Could",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_msss_05091_mrdi_5091MD0018240000402184E01_DXXX.jpg",
-      "published_at": "2026-12-05T00:20:06Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
-        }
-      ]
-    },
-    {
-      "title_th": "SpaceX ปล่อยดาวเทียมเรดาร์แคนาดาพร้อมดาวเทียมร่วมรวม 5 ดวง",
-      "summary_th": "จรวด Falcon 9 ทะยานออกจากฐาน Space Launch Complex 40 ที่ Cape Canaveral เพื่อส่งดาวเทียมเรดาร์ของแคนาดา 2 ดวงขึ้นสู่อวกาศ นอกจากนี้ยังบรรทุกดาวเทียมขนาดเล็กร่วมเดินทางอีก 3 ดวง และปล่อยเข้าสู่วงโคจรได้ครบทั้งหมด",
-      "category": "จรวดและการปล่อย",
-      "title_en": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
-      "published_at": "2026-12-04T21:48:47Z",
-      "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/"
-        }
-      ]
-    },
-    {
-      "title_th": "SpaceX เตรียมทดสอบ Ship 43 และขนย้าย Booster 24 ไป KSC",
-      "summary_th": "SpaceX มีกำหนดการทดสอบ Static Fire ยาน Ship 43 ในเวลาไม่ถึงหนึ่งเดือนหลังเที่ยวบิน Flight 15 ขณะเดียวกันก็กำลังเตรียมนำจรวด Booster 24 ไปยัง KSC",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Ship 43 set for static fire as Booster 24 preps for KSC",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Ship-43-to-Masseys-scaled.jpg",
-      "published_at": "2026-12-04T21:08:03Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/ship-43-static-fire-booster-24-ksc/"
-        }
-      ]
-    },
-    {
-      "title_th": "ลูกเรือภารกิจ Artemis III ตรวจสอบยาน Orion เตรียมความพร้อม",
-      "summary_th": "นักบินอวกาศของ NASA และ ESA ตรวจสอบแผงหน้าต่างของยานอวกาศ Orion ก่อนเริ่มภารกิจ Artemis III โดยระหว่างภารกิจดังกล่าว ลูกเรือจะต้องทำการทดสอบนัดพบและเชื่อมต่อยานที่สำคัญในอวกาศ",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Artemis III Crew Inspects Orion",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg",
-      "published_at": "2026-12-04T17:19:39Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
         }
       ]
     }
