@@ -1,39 +1,207 @@
 {
-  "updated_at": "2026-12-07T03:50:45+00:00",
-  "model": "gemini:gemini-flash-lite-latest",
+  "updated_at": "2026-12-09T07:12:37+00:00",
+  "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Falcon 9 Block 5 | OneWeb 21",
-    "net": "2026-12-07T15:50:00Z",
-    "provider": "SpaceX",
-    "location": "Vandenberg SFB, CA, USA",
+    "name": "Long March 4B | Unknown Payload",
+    "net": "2026-12-09T23:25:00Z",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
     "status": "Go"
   },
   "stories": [
     {
-      "title_th": "DLR เลื่อนปล่อยจรวด ReFEx ไปเป็นพฤษภาคม 2027",
-      "summary_th": "หน่วยงานอวกาศเยอรมนี DLR ประกาศเลื่อนกำหนดการปล่อยจรวดทดสอบ Reusability Flight Experiment (ReFEx) ไปเป็นเดือนพฤษภาคม 2027 เนื่องจากการทดสอบรอบสุดท้ายยังคงดำเนินอยู่ การปล่อยเดิมทีเคยคาดว่าจะเกิดขึ้นก่อนสิ้นปี 2026",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Launch of DLR’s Reusable Rocket Stage Demonstrator Slips to May 2027",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Launch-of-DLRs-Reusable-Rocket-Stage-Demonstrator-Slips-to-May-2027.webp",
-      "published_at": "2026-12-06T06:00:31Z",
+      "title_th": "NASA เผยภาพชุดแรกจาก Nancy Grace Roman Space Telescope",
+      "summary_th": "NASA เปิดเผยภาพถ่ายชุดแรกจากกล้อง Nancy Grace Roman Space Telescope ที่แสดงให้เห็นมุมมองจักรวาลความละเอียดสูงและครอบคลุมพื้นที่กว้างใหญ่ เช่น Carina Nebula และกระจุกดาราจักร Abell 3128 กล้องโทรทรรศน์นี้มีมุมมองกว้างกว่ากล้อง Hubble อย่างน้อย 100 เท่า ซึ่งช่วยให้สามารถสำรวจท้องฟ้าได้เร็วกว่าเดิมราว 1,000 เท่า",
+      "category": "ดาราศาสตร์",
+      "title_en": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
+      "published_at": "2026-12-07T20:37:09Z",
       "sources": [
         {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/launch-of-dlrs-reusable-rocket-stage-demonstrator-slips-to-may-2027/"
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
+        },
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
+        },
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
         }
       ]
     },
     {
-      "title_th": "SpaceX เตรียมปล่อยดาวเทียมข่าวกรองให้ NRO",
-      "summary_th": "SpaceX มีกำหนดปล่อยดาวเทียมรวบรวมข่าวกรองให้กับ NRO ซึ่งนับเป็นภารกิจที่ 5 ของปี 2026 ที่สนับสนุนกลุ่มดาวเทียมวงโคจรต่ำของโลก โดยการปล่อยจะจัดขึ้นที่ฐานทัพอวกาศ Vandenberg Space Force Base",
-      "category": "ดาวเทียม",
-      "title_en": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
-      "published_at": "2026-12-05T18:44:12Z",
+      "title_th": "NASA ร่วมมือองค์การอวกาศอิตาลี พัฒนาโมดูลที่พักอาศัยบนดวงจันทร์",
+      "summary_th": "NASA ลงนามข้อตกลงร่วมกับ Italian Space Agency (ASI) เพื่อออกแบบและพัฒนาโมดูลที่อยู่อาศัยสำหรับฐานบนดวงจันทร์ ข้อตกลงนี้นับเป็นความร่วมมือสำคัญครั้งแรกนับตั้งแต่มีการประกาศโครงการ Moon Base เมื่อช่วงต้นปี",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
+      "published_at": "2026-12-08T22:09:10Z",
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
+        }
+      ]
+    },
+    {
+      "title_th": "ยานโรเวอร์บนดาวอังคารของ NASA สร้างสถิติระยะทางและความสูงใหม่",
+      "summary_th": "ยานสำรวจ Perseverance ของ NASA ทำลายสถิติเป็นยานพาหนะที่ขับเคลื่อนได้ไกลที่สุดบนดาวดวงอื่นด้วยระยะทางกว่า 45.22 กิโลเมตร ขณะที่ยาน Curiosity ไต่ระดับความสูงบน Mount Sharp ทะลุ 1 กิโลเมตร ทั้งสองภารกิจยังคงค้นพบข้อมูลทางวิทยาศาสตร์และสภาพธรณีวิทยาใหม่ๆ บนดาวอังคารอย่างต่อเนื่อง",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
+      "published_at": "2026-12-08T16:58:13Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
+        }
+      ]
+    },
+    {
+      "title_th": "ภารกิจ IMAP เผยโครงสร้างใหม่ของ Heliosphere ขอบระบบสุริยะ",
+      "summary_th": "ข้อมูลจากการปฏิบัติภารกิจ 6 เดือนแรกของยาน IMAP ของ NASA เผยให้เห็นโครงสร้างและรูปร่างใหม่ของ heliosphere ซึ่งเป็นฟองพลาสมาขนาดยักษ์จากดวงอาทิตย์ โครงสร้างนี้มีบทบาทสำคัญในการช่วยปกป้องระบบสุริยะจากรังสีและอนุภาคพลังงานสูงจากอวกาศ",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
+      "published_at": "2026-12-08T18:00:51Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA เลือก Rocket Lab และ Impulse Space ในภารกิจตรวจสภาพอวกาศ",
+      "summary_th": "NASA ประกาศเลือก Rocket Lab และ Impulse Space เป็นผู้จัดหาในภารกิจกลุ่มดาวเทียม Geospace Dynamics Constellation ภายใต้โครงการ Sword และ Shield ดาวเทียมเหล่านี้จะถูกส่งเข้าสู่วงโคจรต่ำมากของโลกเพื่อตรวจวัดสภาพอวกาศและช่วยป้องกันอันตรายที่อาจกระทบต่อโลก",
+      "category": "ดาวเทียม",
+      "title_en": "NASA Selects First Vendors for Space Weather Constellation",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
+      "published_at": "2026-12-08T21:00:31Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
+        }
+      ]
+    },
+    {
+      "title_th": "สภาคองเกรสเสนอร่างกฎหมายใหม่ หนุน NASA สานต่อโครงการ Artemis",
+      "summary_th": "คณะกรรมาธิการจากสภาผู้แทนราษฎรและวุฒิสภาสหรัฐฯ ได้เปิดเผยเนื้อหาของร่างกฎหมาย 2026 NASA authorization bill ร่างกฎหมายนี้ได้รับความเห็นชอบร่วมกันจากทั้งสองพรรคเพื่อยืนยันการสนับสนุนโครงการ Artemis ในการสำรวจอวกาศอย่างต่อเนื่อง",
+      "category": "อื่นๆ",
+      "title_en": "House and Senate Committees Release New NASA Authorization Bill",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2025/03/Ted-Cruz-March-2025-252x300.png",
+      "published_at": "2026-12-09T04:31:48Z",
+      "sources": [
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/"
+        }
+      ]
+    },
+    {
+      "title_th": "กล้องโทรทรรศน์ Webb เผยมุมมองอินฟราเรดใหม่ของ Carina Nebula",
+      "summary_th": "กล้องโทรทรรศน์อวกาศ Webb เผยภาพพาโนรามาช่วงอินฟราเรดย่านใกล้ของ Carina Nebula ครอบคลุมพื้นที่กว่า 40 ปีแสง ภาพดังกล่าวแสดงให้เห็นเสาก๊าซและฝุ่นหนาทึบขนาดมหึมาที่กำลังถูกสลายด้วยรังสีอัลตราไวโอเลตและลมดาวฤกษ์กำลังสูง",
+      "category": "ดาราศาสตร์",
+      "title_en": "Webb’s Near-infrared View Highlights Heavyweight Stars",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
+      "published_at": "2026-12-08T17:39:48Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/"
+        }
+      ]
+    },
+    {
+      "title_th": "ArianeGroup เข้าพบ ส.ส. ฝรั่งเศส หลังมีข้อเสนอโอนกิจการเป็นของรัฐ",
+      "summary_th": "ArianeGroup ยืนยันการขอเข้าพบกับ Arnaud Saint-Martin สมาชิกรัฐสภาฝรั่งเศสจากพรรค La France Insoumise การนัดหมายนี้เกิดขึ้นหลังพรรคการเมืองดังกล่าวมีข้อเสนอผลักดันให้ดึงบริษัทเข้ามาอยู่ภายใต้การควบคุมของรัฐบาล",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
+      "published_at": "2026-12-08T15:31:30Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/"
         }
       ]
     }
