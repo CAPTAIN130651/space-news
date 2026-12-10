@@ -1,207 +1,139 @@
 {
-  "updated_at": "2026-12-09T07:12:37+00:00",
-  "model": "gemini:gemini-flash-latest",
+  "updated_at": "2026-12-10T10:51:04+00:00",
+  "model": "gemini:gemini-3.6-flash",
   "next_launch": {
-    "name": "Long March 4B | Unknown Payload",
-    "net": "2026-12-09T23:25:00Z",
+    "name": "Long March 4B | Yaogan 56-22 to 27",
+    "net": "2026-12-09T23:27:00Z",
     "provider": "China Aerospace Science and Technology Corporation",
     "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-    "status": "Go"
+    "status": "Success"
   },
   "stories": [
     {
-      "title_th": "NASA เผยภาพชุดแรกจาก Nancy Grace Roman Space Telescope",
-      "summary_th": "NASA เปิดเผยภาพถ่ายชุดแรกจากกล้อง Nancy Grace Roman Space Telescope ที่แสดงให้เห็นมุมมองจักรวาลความละเอียดสูงและครอบคลุมพื้นที่กว้างใหญ่ เช่น Carina Nebula และกระจุกดาราจักร Abell 3128 กล้องโทรทรรศน์นี้มีมุมมองกว้างกว่ากล้อง Hubble อย่างน้อย 100 เท่า ซึ่งช่วยให้สามารถสำรวจท้องฟ้าได้เร็วกว่าเดิมราว 1,000 เท่า",
+      "title_th": "ยาน Europa Clipper ของ NASA ถ่ายภาพโลกขณะบินผ่านเพื่อช่วยเร่งความเร็ว",
+      "summary_th": "ยาน Europa Clipper ของ NASA ได้ถ่ายภาพโลกในระหว่างบินผ่านโดยอาศัยแรงโน้มถ่วงของโลกช่วยปรับวิถีและเพิ่มความเร็ว ยานกำลังเดินทางไปยังระบบดาวพฤหัสบดีเพื่อสำรวจดวงจันทร์ Europa โดยมีกำหนดเข้าสู่วงโคจรในเดือนเมษายน 2030",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg",
+      "published_at": "2026-12-09T17:33:54Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
+        }
+      ]
+    },
+    {
+      "title_th": "กล้อง Chandra พบคู่หลุมดำมวลยิ่งยวดใกล้กันที่สุดในจักรวาลยุคแรก",
+      "summary_th": "นักดาราศาสตร์ใช้กล้องโทรทรรศน์รังสีเอ็กซ์ Chandra ของ NASA ค้นพบหลักฐานของคู่หลุมดำมวลยิ่งยวดที่โคจรรอบกันอย่างใกล้ชิดที่สุดในจักรวาลยุคแรก โดยหลุมดำทั้งสองอยู่ห่างกันเพียง 570 ปีแสง ซึ่งเป็นระยะห่างที่น้อยที่สุดเท่าที่เคยยืนยันได้",
       "category": "ดาราศาสตร์",
-      "title_en": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg",
-      "published_at": "2026-12-07T20:37:09Z",
+      "title_en": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg",
+      "published_at": "2026-12-09T19:46:11Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
-        },
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/"
-        },
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/nasa-rejoices-in-first-images-from-roman-space-telescope/"
-        },
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/roman-first-images/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/"
+          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
         }
       ]
     },
     {
-      "title_th": "NASA ร่วมมือองค์การอวกาศอิตาลี พัฒนาโมดูลที่พักอาศัยบนดวงจันทร์",
-      "summary_th": "NASA ลงนามข้อตกลงร่วมกับ Italian Space Agency (ASI) เพื่อออกแบบและพัฒนาโมดูลที่อยู่อาศัยสำหรับฐานบนดวงจันทร์ ข้อตกลงนี้นับเป็นความร่วมมือสำคัญครั้งแรกนับตั้งแต่มีการประกาศโครงการ Moon Base เมื่อช่วงต้นปี",
+      "title_th": "ESA เตรียมออกแบบระบบกู้คืนยาน Space Rider ใหม่หลังการทดสอบล้มเหลว",
+      "summary_th": "องค์การอวกาศยุโรปหรือ ESA ระบุว่าข้อบกพร่องในระบบกู้คืนเป็นหนึ่งในสาเหตุสำคัญที่ทำให้การทดสอบปล่อยยาน Space Rider ขนาดเท่าจริงล้มเหลวในเดือนตุลาคม ทาง ESA จึงเตรียมปรับปรุงและออกแบบระบบกู้คืนยานอวกาศที่นำกลับมาใช้ใหม่ได้นี้อีกครั้ง",
       "category": "สำรวจอวกาศ",
-      "title_en": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg",
-      "published_at": "2026-12-08T22:09:10Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/"
-        }
-      ]
-    },
-    {
-      "title_th": "ยานโรเวอร์บนดาวอังคารของ NASA สร้างสถิติระยะทางและความสูงใหม่",
-      "summary_th": "ยานสำรวจ Perseverance ของ NASA ทำลายสถิติเป็นยานพาหนะที่ขับเคลื่อนได้ไกลที่สุดบนดาวดวงอื่นด้วยระยะทางกว่า 45.22 กิโลเมตร ขณะที่ยาน Curiosity ไต่ระดับความสูงบน Mount Sharp ทะลุ 1 กิโลเมตร ทั้งสองภารกิจยังคงค้นพบข้อมูลทางวิทยาศาสตร์และสภาพธรณีวิทยาใหม่ๆ บนดาวอังคารอย่างต่อเนื่อง",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26807-curiositys-panorama-of-mishe-mokwa-butte.jpg",
-      "published_at": "2026-12-08T16:58:13Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/curiositys-close-up-of-crystal-forms-on-nazca/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/curiositys-panorama-of-mishe-mokwa-butte/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
-        }
-      ]
-    },
-    {
-      "title_th": "ภารกิจ IMAP เผยโครงสร้างใหม่ของ Heliosphere ขอบระบบสุริยะ",
-      "summary_th": "ข้อมูลจากการปฏิบัติภารกิจ 6 เดือนแรกของยาน IMAP ของ NASA เผยให้เห็นโครงสร้างและรูปร่างใหม่ของ heliosphere ซึ่งเป็นฟองพลาสมาขนาดยักษ์จากดวงอาทิตย์ โครงสร้างนี้มีบทบาทสำคัญในการช่วยปกป้องระบบสุริยะจากรังสีและอนุภาคพลังงานสูงจากอวกาศ",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
-      "published_at": "2026-12-08T18:00:51Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เลือก Rocket Lab และ Impulse Space ในภารกิจตรวจสภาพอวกาศ",
-      "summary_th": "NASA ประกาศเลือก Rocket Lab และ Impulse Space เป็นผู้จัดหาในภารกิจกลุ่มดาวเทียม Geospace Dynamics Constellation ภายใต้โครงการ Sword และ Shield ดาวเทียมเหล่านี้จะถูกส่งเข้าสู่วงโคจรต่ำมากของโลกเพื่อตรวจวัดสภาพอวกาศและช่วยป้องกันอันตรายที่อาจกระทบต่อโลก",
-      "category": "ดาวเทียม",
-      "title_en": "NASA Selects First Vendors for Space Weather Constellation",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg",
-      "published_at": "2026-12-08T21:00:31Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/"
-        }
-      ]
-    },
-    {
-      "title_th": "สภาคองเกรสเสนอร่างกฎหมายใหม่ หนุน NASA สานต่อโครงการ Artemis",
-      "summary_th": "คณะกรรมาธิการจากสภาผู้แทนราษฎรและวุฒิสภาสหรัฐฯ ได้เปิดเผยเนื้อหาของร่างกฎหมาย 2026 NASA authorization bill ร่างกฎหมายนี้ได้รับความเห็นชอบร่วมกันจากทั้งสองพรรคเพื่อยืนยันการสนับสนุนโครงการ Artemis ในการสำรวจอวกาศอย่างต่อเนื่อง",
-      "category": "อื่นๆ",
-      "title_en": "House and Senate Committees Release New NASA Authorization Bill",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2025/03/Ted-Cruz-March-2025-252x300.png",
-      "published_at": "2026-12-09T04:31:48Z",
-      "sources": [
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/house-and-senate-committees-release-new-nasa-authorization-bill/"
-        }
-      ]
-    },
-    {
-      "title_th": "กล้องโทรทรรศน์ Webb เผยมุมมองอินฟราเรดใหม่ของ Carina Nebula",
-      "summary_th": "กล้องโทรทรรศน์อวกาศ Webb เผยภาพพาโนรามาช่วงอินฟราเรดย่านใกล้ของ Carina Nebula ครอบคลุมพื้นที่กว่า 40 ปีแสง ภาพดังกล่าวแสดงให้เห็นเสาก๊าซและฝุ่นหนาทึบขนาดมหึมาที่กำลังถูกสลายด้วยรังสีอัลตราไวโอเลตและลมดาวฤกษ์กำลังสูง",
-      "category": "ดาราศาสตร์",
-      "title_en": "Webb’s Near-infrared View Highlights Heavyweight Stars",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55689088597-268d47a2b4-o.jpg",
-      "published_at": "2026-12-08T17:39:48Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/"
-        }
-      ]
-    },
-    {
-      "title_th": "ArianeGroup เข้าพบ ส.ส. ฝรั่งเศส หลังมีข้อเสนอโอนกิจการเป็นของรัฐ",
-      "summary_th": "ArianeGroup ยืนยันการขอเข้าพบกับ Arnaud Saint-Martin สมาชิกรัฐสภาฝรั่งเศสจากพรรค La France Insoumise การนัดหมายนี้เกิดขึ้นหลังพรรคการเมืองดังกล่าวมีข้อเสนอผลักดันให้ดึงบริษัทเข้ามาอยู่ภายใต้การควบคุมของรัฐบาล",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "ArianeGroup Meets With French Lawmaker Pushing for Its Nationalisation",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ArianeGroup-Meets-With-French-Lawmaker-Pushing-for-its-Nationalisation.webp",
-      "published_at": "2026-12-08T15:31:30Z",
+      "title_en": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redesign-Space-Rider-Recovery-System-Following-Failed-Drop-Test.webp",
+      "published_at": "2026-12-10T06:00:28Z",
       "sources": [
         {
           "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/arianegroup-meets-with-french-lawmaker-pushing-for-its-nationalisation/"
+          "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เตรียมปล่อยดาวเทียมลับ NROL-53 ขึ้นสู่วงโคจรแบบ Retrograde",
+      "summary_th": "SpaceX เตรียมใช้จรวด Falcon 9 นำส่งดาวเทียมความลับในภารกิจ NROL-53 ของ National Reconnaissance Office ขึ้นสู่วงโคจรแบบ Retrograde การปล่อยจะมีขึ้นจากฐานทัพอวกาศ Vandenberg Space Force Base",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+      "published_at": "2026-12-10T02:03:43Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+        }
+      ]
+    },
+    {
+      "title_th": "ICEYE ยื่นข้อเสนอซื้อกิจการผู้สร้างจรวด Avio มูลค่า 2.05 พันล้านยูโร",
+      "summary_th": "ICEYE ผู้ผลิตและผู้ให้บริการดาวเทียมจากฟินแลนด์ได้ยื่นเอกสารเสนอซื้อกิจการ Avio บริษัทผู้สร้างจรวดของอิตาลีอย่างเป็นทางการ มูลค่าข้อเสนออยู่ที่ 2.05 พันล้านยูโร โดยยื่นต่อหน่วยงานกำกับดูแลตลาดการเงินของอิตาลีแล้ว",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ICEYE-Moves-Forward-with-Avio-Takeover-Bid-Submitting-Key-Regulatory-Filing.webp",
+      "published_at": "2026-12-09T07:16:54Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
+        }
+      ]
+    },
+    {
+      "title_th": "BioAstra จองที่นั่งมนุษย์อวกาศบนสถานีอวกาศเอกชน Starlab",
+      "summary_th": "BioAstra องค์กรไม่แสวงหากำไรจากแคลิฟอร์เนีย ได้ทำการจองที่นั่งสำหรับนักบินอวกาศบนสถานีอวกาศ Starlab นับเป็นที่นั่งแรกที่ถูกจองสำหรับการเที่ยวบินระยะยาวบนสถานีอวกาศภาคเอกชนในอนาคต",
+      "category": "สถานีอวกาศ",
+      "title_en": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg",
+      "published_at": "2026-12-09T14:03:21Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA มอบสัญญาการสนับสนุนวิศวกรรมขนส่งสำหรับฐานบนดวงจันทร์",
+      "summary_th": "NASA คัดเลือกบริษัท a.i. solutions Inc. ให้ทำหน้าที่สนับสนุนงานวิศวกรรมและการปฏิบัติการภารกิจแก่ Moon Base Transportation Office ที่ Kennedy Space Center ซึ่งสำนักงานนี้จะทำงานร่วมกับผู้ให้บริการภาคเอกชนในการขนส่งอุปกรณ์และเสบียงเพื่อสร้างและรักษาฐานบนดวงจันทร์",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA Awards Moon Base Transportation Engineering Support Contract",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+      "published_at": "2026-12-09T21:58:09Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA สร้างมูลค่าทางเศรษฐกิจให้สหรัฐฯ กว่า 7.37 หมื่นล้านดอลลาร์",
+      "summary_th": "รายงานผลกระทบทางเศรษฐกิจของ NASA ระบุว่ากิจกรรมขององค์กรสร้างมูลค่าทางเศรษฐกิจรวมกว่า 73.7 พันล้านดอลลาร์ และสนับสนุนการจ้างงานราว 271,315 ตำแหน่งทั่วสหรัฐอเมริกาในปีงบประมาณ 2025 โดยใช้งบประมาณไม่ถึง 0.5% ของงบประมาณแผ่นดิน",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg",
+      "published_at": "2026-12-09T18:14:54Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/"
         }
       ]
     }
