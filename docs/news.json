@@ -1,61 +1,67 @@
 {
-  "updated_at": "2026-12-10T10:51:04+00:00",
-  "model": "gemini:gemini-3.6-flash",
+  "updated_at": "2026-12-11T11:48:13+00:00",
+  "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Long March 4B | Yaogan 56-22 to 27",
-    "net": "2026-12-09T23:27:00Z",
+    "name": "Long March 4B | Gaofen 7-02",
+    "net": "2026-12-11T03:11:00Z",
     "provider": "China Aerospace Science and Technology Corporation",
-    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "ยาน Europa Clipper ของ NASA ถ่ายภาพโลกขณะบินผ่านเพื่อช่วยเร่งความเร็ว",
-      "summary_th": "ยาน Europa Clipper ของ NASA ได้ถ่ายภาพโลกในระหว่างบินผ่านโดยอาศัยแรงโน้มถ่วงของโลกช่วยปรับวิถีและเพิ่มความเร็ว ยานกำลังเดินทางไปยังระบบดาวพฤหัสบดีเพื่อสำรวจดวงจันทร์ Europa โดยมีกำหนดเข้าสู่วงโคจรในเดือนเมษายน 2030",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg",
-      "published_at": "2026-12-09T17:33:54Z",
+      "title_th": "Relativity Space คว้าสัญญาใหญ่จาก Amazon และแผนสร้างฐานยิงใหม่",
+      "summary_th": "Relativity Space ได้รับคำสั่งซื้ออย่างน้อย 70 ครั้งสำหรับจรวด Terran R รวมถึงสัญญาปล่อยดาวเทียม Amazon Leo เริ่มต้นปี 2028 บริษัทเตรียมสร้างฐานยิงแห่งที่สองที่ Cape Canaveral เพื่อรองรับดีลที่ขยายตัวนี้",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
+      "published_at": "2026-12-11T02:11:23Z",
       "sources": [
         {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/"
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
         },
         {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/uncategorized/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"
         },
         {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-crescent-earth/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/"
+          "name": "Arstechnica",
+          "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
         }
       ]
     },
     {
-      "title_th": "กล้อง Chandra พบคู่หลุมดำมวลยิ่งยวดใกล้กันที่สุดในจักรวาลยุคแรก",
-      "summary_th": "นักดาราศาสตร์ใช้กล้องโทรทรรศน์รังสีเอ็กซ์ Chandra ของ NASA ค้นพบหลักฐานของคู่หลุมดำมวลยิ่งยวดที่โคจรรอบกันอย่างใกล้ชิดที่สุดในจักรวาลยุคแรก โดยหลุมดำทั้งสองอยู่ห่างกันเพียง 570 ปีแสง ซึ่งเป็นระยะห่างที่น้อยที่สุดเท่าที่เคยยืนยันได้",
-      "category": "ดาราศาสตร์",
-      "title_en": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg",
-      "published_at": "2026-12-09T19:46:11Z",
+      "title_th": "Leonardo เพิ่มสัดส่วนการถือหุ้นใน Avio เกือบ 30%",
+      "summary_th": "บริษัทด้านอวกาศและป้องกันประเทศของอิตาลี Leonardo ประกาศแผนเพิ่มสัดส่วนการถือหุ้นในผู้สร้างจรวด Avio จาก 18% เป็นเกือบ 30% พร้อมสนับสนุนความสนใจของ ICEYE ในการเข้าซื้อกิจการ Avio",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
+      "published_at": "2026-12-11T06:00:47Z",
       "sources": [
         {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/"
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"
         }
       ]
     },
     {
-      "title_th": "ESA เตรียมออกแบบระบบกู้คืนยาน Space Rider ใหม่หลังการทดสอบล้มเหลว",
-      "summary_th": "องค์การอวกาศยุโรปหรือ ESA ระบุว่าข้อบกพร่องในระบบกู้คืนเป็นหนึ่งในสาเหตุสำคัญที่ทำให้การทดสอบปล่อยยาน Space Rider ขนาดเท่าจริงล้มเหลวในเดือนตุลาคม ทาง ESA จึงเตรียมปรับปรุงและออกแบบระบบกู้คืนยานอวกาศที่นำกลับมาใช้ใหม่ได้นี้อีกครั้ง",
+      "title_th": "ESA ลงนามสัญญา European Launcher Challenge กับ MaiaSpace",
+      "summary_th": "องค์การอวกาศยุโรป (ESA) ได้ลงนามสัญญา European Launcher Challenge มูลค่า 173 ล้านยูโรกับ MaiaSpace บริษัทลูกของ ArianeGroup หลังจากล่าช้ากว่าคู่แข่งรายอื่นสามเดือน",
+      "category": "จรวดและการปล่อย",
+      "title_en": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
+      "published_at": "2026-12-10T15:25:45Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/"
+        }
+      ]
+    },
+    {
+      "title_th": "ESA เตรียมออกแบบระบบกู้คืน Space Rider ใหม่หลังการทดสอบล้มเหลว",
+      "summary_th": "องค์การอวกาศยุโรป (ESA) ระบุข้อบกพร่องในระบบกู้คืนของ Space Rider ซึ่งเป็นสาเหตุให้สูญเสียโมเดลจำลองระหว่างการทดสอบหล่นเมื่อเดือนตุลาคมที่ผ่านมา และจะทำการออกแบบใหม่",
       "category": "สำรวจอวกาศ",
       "title_en": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
       "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redesign-Space-Rider-Recovery-System-Following-Failed-Drop-Test.webp",
@@ -68,8 +74,40 @@
       ]
     },
     {
-      "title_th": "SpaceX เตรียมปล่อยดาวเทียมลับ NROL-53 ขึ้นสู่วงโคจรแบบ Retrograde",
-      "summary_th": "SpaceX เตรียมใช้จรวด Falcon 9 นำส่งดาวเทียมความลับในภารกิจ NROL-53 ของ National Reconnaissance Office ขึ้นสู่วงโคจรแบบ Retrograde การปล่อยจะมีขึ้นจากฐานทัพอวกาศ Vandenberg Space Force Base",
+      "title_th": "NASA เดินหน้าพัฒนางานวิจัยสถานีอวกาศเพื่อสนับสนุนฐานบนดวงจันทร์และดาวอังคาร",
+      "summary_th": "NASA ใช้ International Space Station ทดสอบเทคโนโลยีการสร้างที่อยู่อาศัยและการผลิตวัสดุสำหรับภารกิจดวงจันทร์และดาวอังคาร นอกจากนี้ NASA และอิตาลียังได้ลงนามข้อตกลงสำหรับโมดูลที่อยู่อาศัยอเนกประสงค์ในอนาคต",
+      "category": "สถานีอวกาศ",
+      "title_en": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
+      "published_at": "2026-12-10T16:30:00Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+        }
+      ]
+    },
+    {
+      "title_th": "BepiColombo กลายเป็นภารกิจสองยานอวกาศลำแรกที่ดาวพุธ",
+      "summary_th": "ยานอวกาศ BepiColombo ของ ESA เดินทางถึงดาวพุธ และสร้างประวัติศาสตร์เป็นภารกิจแรกที่มีการใช้ยานอวกาศสองลำปฏิบัติการรอบดาวพุธพร้อมกัน",
+      "category": "สำรวจอวกาศ",
+      "title_en": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
+      "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
+      "published_at": "2026-12-10T09:40:00Z",
+      "sources": [
+        {
+          "name": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เตรียมปล่อยภารกิจลับ NROL-53 ให้กับ NRO",
+      "summary_th": "SpaceX มีกำหนดการปล่อยจรวด Falcon 9 สำหรับภารกิจลับ NROL-53 ของ National Reconnaissance Office สู่轨โคจรทวนการหมุนของโลกจากฐานทัพอวกาศ Vandenberg",
       "category": "จรวดและการปล่อย",
       "title_en": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
@@ -82,58 +120,16 @@
       ]
     },
     {
-      "title_th": "ICEYE ยื่นข้อเสนอซื้อกิจการผู้สร้างจรวด Avio มูลค่า 2.05 พันล้านยูโร",
-      "summary_th": "ICEYE ผู้ผลิตและผู้ให้บริการดาวเทียมจากฟินแลนด์ได้ยื่นเอกสารเสนอซื้อกิจการ Avio บริษัทผู้สร้างจรวดของอิตาลีอย่างเป็นทางการ มูลค่าข้อเสนออยู่ที่ 2.05 พันล้านยูโร โดยยื่นต่อหน่วยงานกำกับดูแลตลาดการเงินของอิตาลีแล้ว",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "ICEYE Moves Forward with Avio Takeover Bid, Submitting Key Regulatory Filing",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ICEYE-Moves-Forward-with-Avio-Takeover-Bid-Submitting-Key-Regulatory-Filing.webp",
-      "published_at": "2026-12-09T07:16:54Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/iceye-moves-forward-with-avio-takeover-bid-submitting-key-regulatory-filing/"
-        }
-      ]
-    },
-    {
-      "title_th": "BioAstra จองที่นั่งมนุษย์อวกาศบนสถานีอวกาศเอกชน Starlab",
-      "summary_th": "BioAstra องค์กรไม่แสวงหากำไรจากแคลิฟอร์เนีย ได้ทำการจองที่นั่งสำหรับนักบินอวกาศบนสถานีอวกาศ Starlab นับเป็นที่นั่งแรกที่ถูกจองสำหรับการเที่ยวบินระยะยาวบนสถานีอวกาศภาคเอกชนในอนาคต",
-      "category": "สถานีอวกาศ",
-      "title_en": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg",
-      "published_at": "2026-12-09T14:03:21Z",
-      "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA มอบสัญญาการสนับสนุนวิศวกรรมขนส่งสำหรับฐานบนดวงจันทร์",
-      "summary_th": "NASA คัดเลือกบริษัท a.i. solutions Inc. ให้ทำหน้าที่สนับสนุนงานวิศวกรรมและการปฏิบัติการภารกิจแก่ Moon Base Transportation Office ที่ Kennedy Space Center ซึ่งสำนักงานนี้จะทำงานร่วมกับผู้ให้บริการภาคเอกชนในการขนส่งอุปกรณ์และเสบียงเพื่อสร้างและรักษาฐานบนดวงจันทร์",
+      "title_th": "อาสาสมัคร NASA ร่วมเขียนงานวิจัยวิทยาศาสตร์มากกว่า 1,000 คน",
+      "summary_th": "NASA รายงานว่ามีอาสาสมัครในโครงการวิทยาศาสตร์มากกว่า 1,000 คนที่ได้ร่วมเขียนบทความวิจัยที่ผ่านการตรวจสอบโดยผู้ทรงคุณวุฒิเคียงข้างนักวิทยาศาสตร์ โดยมีถึง 30 บทความที่อาสาสมัครเป็นผู้เขียนชื่อแรก",
       "category": "สำรวจอวกาศ",
-      "title_en": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-      "published_at": "2026-12-09T21:58:09Z",
+      "title_en": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg",
+      "published_at": "2026-12-10T22:55:00Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA สร้างมูลค่าทางเศรษฐกิจให้สหรัฐฯ กว่า 7.37 หมื่นล้านดอลลาร์",
-      "summary_th": "รายงานผลกระทบทางเศรษฐกิจของ NASA ระบุว่ากิจกรรมขององค์กรสร้างมูลค่าทางเศรษฐกิจรวมกว่า 73.7 พันล้านดอลลาร์ และสนับสนุนการจ้างงานราว 271,315 ตำแหน่งทั่วสหรัฐอเมริกาในปีงบประมาณ 2025 โดยใช้งบประมาณไม่ถึง 0.5% ของงบประมาณแผ่นดิน",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg",
-      "published_at": "2026-12-09T18:14:54Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/"
+          "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
         }
       ]
     }
