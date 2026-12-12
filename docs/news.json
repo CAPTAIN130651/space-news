@@ -1,135 +1,95 @@
 {
-  "updated_at": "2026-12-11T11:48:13+00:00",
-  "model": "gemini:gemini-flash-lite-latest",
+  "updated_at": "2026-12-12T12:00:16+00:00",
+  "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Long March 4B | Gaofen 7-02",
-    "net": "2026-12-11T03:11:00Z",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+    "net": "2026-12-11T13:30:00Z",
+    "provider": "Russian Space Forces",
+    "location": "Plesetsk Cosmodrome, Russian Federation",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "Relativity Space คว้าสัญญาใหญ่จาก Amazon และแผนสร้างฐานยิงใหม่",
-      "summary_th": "Relativity Space ได้รับคำสั่งซื้ออย่างน้อย 70 ครั้งสำหรับจรวด Terran R รวมถึงสัญญาปล่อยดาวเทียม Amazon Leo เริ่มต้นปี 2028 บริษัทเตรียมสร้างฐานยิงแห่งที่สองที่ Cape Canaveral เพื่อรองรับดีลที่ขยายตัวนี้",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
-      "published_at": "2026-12-11T02:11:23Z",
+      "title_th": "ESA ยืนยันการทดสอบบินครั้งแรกของ Themis จะไม่เกิดขึ้นในปี 2026",
+      "summary_th": "องค์การอวกาศยุโรป (ESA) ยืนยันว่าการทดสอบบินครั้งแรกของจรวดนำกลับมาใช้ใหม่ Themis จะไม่เกิดขึ้นในปี 2026 ทางด้าน ArianeGroup และ SSC Space เตรียมตัดสินใจทิศทางโครงการก่อนสิ้นเดือนพฤศจิกายน ก่อนจะถึงช่วงปิดทำการในฤดูหนาว",
+      "category": "จรวดและการปล่อย",
+      "title_en": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
+      "published_at": "2026-12-12T06:00:24Z",
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/"
-        },
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/relativity-second-cape-pad-terran-r-expanded-amazon-leo/"
-        },
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/"
+        }
+      ]
+    },
+    {
+      "title_th": "ยาน Voyager 1 ขาดการติดต่อ NASA ลองแก้ปัญหาด้วยการรีสตาร์ตระบบ",
+      "summary_th": "ยานสำรวจอวกาศ Voyager 1 ซึ่งปัจจุบันเดินทางอยู่ห่างจากโลกมากกว่าหนึ่งวันแสงได้หยุดการติดต่อสื่อสารลง ส่งผลให้ NASA พยายามกู้คืนระบบด้วยการสั่งปิดและเปิดใหม่อีกครั้งเพื่อแก้ปัญหาดังกล่าว",
+      "category": "สำรวจอวกาศ",
+      "title_en": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
+      "published_at": "2026-12-11T20:07:30Z",
+      "sources": [
         {
           "name": "Arstechnica",
-          "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/"
+          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
         }
       ]
     },
     {
-      "title_th": "Leonardo เพิ่มสัดส่วนการถือหุ้นใน Avio เกือบ 30%",
-      "summary_th": "บริษัทด้านอวกาศและป้องกันประเทศของอิตาลี Leonardo ประกาศแผนเพิ่มสัดส่วนการถือหุ้นในผู้สร้างจรวด Avio จาก 18% เป็นเกือบ 30% พร้อมสนับสนุนความสนใจของ ICEYE ในการเข้าซื้อกิจการ Avio",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Leonardo to Boost Stake in Italian Rocket Builder Avio From 18% to Nearly 30%",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Leonardo-to-Boost-Stake-in-Italian-Rocket-Builder-Avio-From-18-to-Nearly-30-Percent.webp",
-      "published_at": "2026-12-11T06:00:47Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/leonardo-to-boost-stake-in-italian-rocket-builder-avio-from-18-to-nearly-30/"
-        }
-      ]
-    },
-    {
-      "title_th": "ESA ลงนามสัญญา European Launcher Challenge กับ MaiaSpace",
-      "summary_th": "องค์การอวกาศยุโรป (ESA) ได้ลงนามสัญญา European Launcher Challenge มูลค่า 173 ล้านยูโรกับ MaiaSpace บริษัทลูกของ ArianeGroup หลังจากล่าช้ากว่าคู่แข่งรายอื่นสามเดือน",
-      "category": "จรวดและการปล่อย",
-      "title_en": "ESA Awards MaiaSpace Launcher Challenge Contract Months After Others",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Awards-MaiaSpace-Launcher-Challenge-Contract-Months-After-Others.webp",
-      "published_at": "2026-12-10T15:25:45Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/esa-awards-maiaspace-launcher-challenge-contract-months-after-others/"
-        }
-      ]
-    },
-    {
-      "title_th": "ESA เตรียมออกแบบระบบกู้คืน Space Rider ใหม่หลังการทดสอบล้มเหลว",
-      "summary_th": "องค์การอวกาศยุโรป (ESA) ระบุข้อบกพร่องในระบบกู้คืนของ Space Rider ซึ่งเป็นสาเหตุให้สูญเสียโมเดลจำลองระหว่างการทดสอบหล่นเมื่อเดือนตุลาคมที่ผ่านมา และจะทำการออกแบบใหม่",
+      "title_th": "NASA เผยเรื่องราว Rise มาสคอตและตัววัดสภาวะไร้น้ำหนักของ Artemis II",
+      "summary_th": "ภารกิจประวัติศาสตร์ Artemis II ของ NASA ได้พานักบินอวกาศเดินทางไปโคจรรอบดวงจันทร์เป็นครั้งแรกในรอบกว่า 50 ปี นอกจากทีมนักบินอวกาศแล้ว ภารกิจนี้ยังมี Rise ซึ่งทำหน้าที่เป็นทั้งตัวตรวจวัดสภาวะไร้น้ำหนักและมาสคอตประจำภารกิจร่วมเดินทางไปด้วยกัน",
       "category": "สำรวจอวกาศ",
-      "title_en": "ESA to Redesign Space Rider Recovery System Following Failed Drop Test",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Redesign-Space-Rider-Recovery-System-Following-Failed-Drop-Test.webp",
-      "published_at": "2026-12-10T06:00:28Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/esa-to-redesign-space-rider-recovery-system-following-failed-drop-test/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เดินหน้าพัฒนางานวิจัยสถานีอวกาศเพื่อสนับสนุนฐานบนดวงจันทร์และดาวอังคาร",
-      "summary_th": "NASA ใช้ International Space Station ทดสอบเทคโนโลยีการสร้างที่อยู่อาศัยและการผลิตวัสดุสำหรับภารกิจดวงจันทร์และดาวอังคาร นอกจากนี้ NASA และอิตาลียังได้ลงนามข้อตกลงสำหรับโมดูลที่อยู่อาศัยอเนกประสงค์ในอนาคต",
-      "category": "สถานีอวกาศ",
-      "title_en": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss066e078282medium.jpg",
-      "published_at": "2026-12-10T16:30:00Z",
+      "title_en": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
+      "image": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
+      "published_at": "2026-12-11T21:39:41Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/"
+          "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
         }
       ]
     },
     {
-      "title_th": "BepiColombo กลายเป็นภารกิจสองยานอวกาศลำแรกที่ดาวพุธ",
-      "summary_th": "ยานอวกาศ BepiColombo ของ ESA เดินทางถึงดาวพุธ และสร้างประวัติศาสตร์เป็นภารกิจแรกที่มีการใช้ยานอวกาศสองลำปฏิบัติการรอบดาวพุธพร้อมกัน",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Arrival: BepiColombo becomes first two-spacecraft mission at Mercury",
-      "image": "https://media.esa.int/global/public/common/misc/2026/12/403033/image-thumb__403033__fit_large/bepicolombo-mpo-simbio-sys-first-mercury-image-2026-10-18.ded0b972.webp",
-      "published_at": "2026-12-10T09:40:00Z",
+      "title_th": "ผู้อำนวยการ Space Development Agency เผยทิศทางอนาคตหน่วยงาน",
+      "summary_th": "GP Sandhoo ผู้อำนวยการ Space Development Agency และ U.S. Space Force ได้ร่วมพูดคุยในรายการ Space Minds ที่งาน Spacepower ณ เมืองออร์แลนโด การสัมภาษณ์ได้เจาะลึกถึงภารกิจและก้าวต่อไปของหน่วยงานในอนาคต",
+      "category": "อื่นๆ",
+      "title_en": "What comes next for the Space Development Agency",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
+      "published_at": "2026-12-12T01:10:18Z",
       "sources": [
         {
-          "name": "ESA",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury"
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
         }
       ]
     },
     {
-      "title_th": "SpaceX เตรียมปล่อยภารกิจลับ NROL-53 ให้กับ NRO",
-      "summary_th": "SpaceX มีกำหนดการปล่อยจรวด Falcon 9 สำหรับภารกิจลับ NROL-53 ของ National Reconnaissance Office สู่轨โคจรทวนการหมุนของโลกจากฐานทัพอวกาศ Vandenberg",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
-      "published_at": "2026-12-10T02:03:43Z",
+      "title_th": "วุฒิสภาสหรัฐฯ ผ่านงบชั่วคราว เลี่ยงชัตดาวน์ถึงมีนาคม 2027",
+      "summary_th": "วุฒิสภาสหรัฐฯ ลงมติผ่านร่างกฎหมายงบประมาณต่อเนื่องชั่วคราว (CR) เพื่อจัดสรรงบประมาณสนับสนุนการทำงานของรัฐบาลไปจนถึงวันที่ 19 มีนาคม 2027 การอนุมัตินี้ช่วยป้องกันไม่ให้เกิดภาวะปิดทำการของหน่วยงานรัฐบาล หลังจากที่ร่างกฎหมายถูกชะลอการพิจารณามาเกือบทั้งวัน",
+      "category": "อื่นๆ",
+      "title_en": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
+      "published_at": "2026-12-12T03:58:54Z",
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/"
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
         }
       ]
     },
     {
-      "title_th": "อาสาสมัคร NASA ร่วมเขียนงานวิจัยวิทยาศาสตร์มากกว่า 1,000 คน",
-      "summary_th": "NASA รายงานว่ามีอาสาสมัครในโครงการวิทยาศาสตร์มากกว่า 1,000 คนที่ได้ร่วมเขียนบทความวิจัยที่ผ่านการตรวจสอบโดยผู้ทรงคุณวุฒิเคียงข้างนักวิทยาศาสตร์ โดยมีถึง 30 บทความที่อาสาสมัครเป็นผู้เขียนชื่อแรก",
-      "category": "สำรวจอวกาศ",
-      "title_en": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg",
-      "published_at": "2026-12-10T22:55:00Z",
+      "title_th": "NASA เผยแพร่ภาพดาราศาสตร์ประจำวัน Phaethon’s Brood",
+      "summary_th": "NASA เผยแพร่ภาพถ่ายดาราศาสตร์ประจำวัน (APOD) ในหัวข้อ Phaethon’s Brood โครงการนี้จัดทำขึ้นเพื่อนำเสนอภาพถ่ายจักรวาลอันน่าตื่นตาตื่นใจในแต่ละวัน พร้อมคำอธิบายประกอบจากนักดาราศาสตร์ผู้เชี่ยวชาญ",
+      "category": "ดาราศาสตร์",
+      "title_en": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
+      "published_at": "2026-12-12T05:05:00Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
         }
       ]
     }
