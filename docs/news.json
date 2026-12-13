@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-12T12:00:16+00:00",
+  "updated_at": "2026-12-13T09:49:03+00:00",
   "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Angara 1.2 | Kosmos (Unknown Payload)",
-    "net": "2026-12-11T13:30:00Z",
-    "provider": "Russian Space Forces",
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "status": "Success"
+    "name": "Electron | BlackSky Gen-3 6",
+    "net": "2026-12-13T12:45:00Z",
+    "provider": "Rocket Lab",
+    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+    "status": "Go"
   },
   "stories": [
     {
-      "title_th": "ESA ยืนยันการทดสอบบินครั้งแรกของ Themis จะไม่เกิดขึ้นในปี 2026",
-      "summary_th": "องค์การอวกาศยุโรป (ESA) ยืนยันว่าการทดสอบบินครั้งแรกของจรวดนำกลับมาใช้ใหม่ Themis จะไม่เกิดขึ้นในปี 2026 ทางด้าน ArianeGroup และ SSC Space เตรียมตัดสินใจทิศทางโครงการก่อนสิ้นเดือนพฤศจิกายน ก่อนจะถึงช่วงปิดทำการในฤดูหนาว",
+      "title_th": "ESA ยืนยันเลื่อนการทดสอบบินจรวด Themis ออกไปจากปี 2026",
+      "summary_th": "องค์การอวกาศยุโรป (ESA) ยืนยันว่าการทดสอบบินครั้งแรกของยานทดสอบจรวดนำกลับมาใช้ใหม่ได้ Themis จะไม่เกิดขึ้นภายในปี 2026 โดยก่อนหน้านี้ ArianeGroup และ SSC Space มีแผนร่วมตัดสินใจก่อนสิ้นเดือนพฤศจิกายน ก่อนเข้าสู่ช่วงปิดทำการฤดูหนาว",
       "category": "จรวดและการปล่อย",
       "title_en": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
       "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
@@ -24,50 +24,8 @@
       ]
     },
     {
-      "title_th": "ยาน Voyager 1 ขาดการติดต่อ NASA ลองแก้ปัญหาด้วยการรีสตาร์ตระบบ",
-      "summary_th": "ยานสำรวจอวกาศ Voyager 1 ซึ่งปัจจุบันเดินทางอยู่ห่างจากโลกมากกว่าหนึ่งวันแสงได้หยุดการติดต่อสื่อสารลง ส่งผลให้ NASA พยายามกู้คืนระบบด้วยการสั่งปิดและเปิดใหม่อีกครั้งเพื่อแก้ปัญหาดังกล่าว",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069.jpg",
-      "published_at": "2026-12-11T20:07:30Z",
-      "sources": [
-        {
-          "name": "Arstechnica",
-          "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เผยเรื่องราว Rise มาสคอตและตัววัดสภาวะไร้น้ำหนักของ Artemis II",
-      "summary_th": "ภารกิจประวัติศาสตร์ Artemis II ของ NASA ได้พานักบินอวกาศเดินทางไปโคจรรอบดวงจันทร์เป็นครั้งแรกในรอบกว่า 50 ปี นอกจากทีมนักบินอวกาศแล้ว ภารกิจนี้ยังมี Rise ซึ่งทำหน้าที่เป็นทั้งตัวตรวจวัดสภาวะไร้น้ำหนักและมาสคอตประจำภารกิจร่วมเดินทางไปด้วยกัน",
-      "category": "สำรวจอวกาศ",
-      "title_en": "Rise of “Rise”: NASA’s Artemis II Mission’s Beloved ZGI, Moon Mascot",
-      "image": "https://images-assets.nasa.gov/image/NHQ202605120023/NHQ202605120023~large.jpg",
-      "published_at": "2026-12-11T21:39:41Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/general/rise-of-rise-nasas-artemis-ii-missions-beloved-zgi-moon-mascot/"
-        }
-      ]
-    },
-    {
-      "title_th": "ผู้อำนวยการ Space Development Agency เผยทิศทางอนาคตหน่วยงาน",
-      "summary_th": "GP Sandhoo ผู้อำนวยการ Space Development Agency และ U.S. Space Force ได้ร่วมพูดคุยในรายการ Space Minds ที่งาน Spacepower ณ เมืองออร์แลนโด การสัมภาษณ์ได้เจาะลึกถึงภารกิจและก้าวต่อไปของหน่วยงานในอนาคต",
-      "category": "อื่นๆ",
-      "title_en": "What comes next for the Space Development Agency",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
-      "published_at": "2026-12-12T01:10:18Z",
-      "sources": [
-        {
-          "name": "SpaceNews",
-          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
-        }
-      ]
-    },
-    {
-      "title_th": "วุฒิสภาสหรัฐฯ ผ่านงบชั่วคราว เลี่ยงชัตดาวน์ถึงมีนาคม 2027",
-      "summary_th": "วุฒิสภาสหรัฐฯ ลงมติผ่านร่างกฎหมายงบประมาณต่อเนื่องชั่วคราว (CR) เพื่อจัดสรรงบประมาณสนับสนุนการทำงานของรัฐบาลไปจนถึงวันที่ 19 มีนาคม 2027 การอนุมัตินี้ช่วยป้องกันไม่ให้เกิดภาวะปิดทำการของหน่วยงานรัฐบาล หลังจากที่ร่างกฎหมายถูกชะลอการพิจารณามาเกือบทั้งวัน",
+      "title_th": "วุฒิสภาสหรัฐฯ ผ่านร่างงบประมาณชั่วคราว เลี่ยงชัตดาวน์รัฐบาล",
+      "summary_th": "วุฒิสภาสหรัฐฯ มีมติอนุมัติร่างกฎหมายงบประมาณชั่วคราว (CR) เพื่อจัดสรรงบประมาณดำเนินงานให้แก่รัฐบาลต่อเนื่องไปจนถึงวันที่ 19 มีนาคม 2027 ความเคลื่อนไหวนี้ช่วยหลีกเลี่ยงภาวะชัตดาวน์ของหน่วยงานรัฐบาลสหรัฐฯ ได้สำเร็จ",
       "category": "อื่นๆ",
       "title_en": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
       "image": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
@@ -80,16 +38,16 @@
       ]
     },
     {
-      "title_th": "NASA เผยแพร่ภาพดาราศาสตร์ประจำวัน Phaethon’s Brood",
-      "summary_th": "NASA เผยแพร่ภาพถ่ายดาราศาสตร์ประจำวัน (APOD) ในหัวข้อ Phaethon’s Brood โครงการนี้จัดทำขึ้นเพื่อนำเสนอภาพถ่ายจักรวาลอันน่าตื่นตาตื่นใจในแต่ละวัน พร้อมคำอธิบายประกอบจากนักดาราศาสตร์ผู้เชี่ยวชาญ",
-      "category": "ดาราศาสตร์",
-      "title_en": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg",
-      "published_at": "2026-12-12T05:05:00Z",
+      "title_th": "ผู้อำนวยการ SDA เผยก้าวต่อไปของ Space Development Agency",
+      "summary_th": "GP Sandhoo ผู้อำนวยการ Space Development Agency และ U.S. Space Force ได้ร่วมให้สัมภาษณ์ในรายการ Space Minds ที่งาน Spacepower ในเมืองออร์แลนโด เพื่อหารือถึงทิศทางการดำเนินงานและก้าวต่อไปของหน่วยงาน",
+      "category": "ดาวเทียม",
+      "title_en": "What comes next for the Space Development Agency",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
+      "published_at": "2026-12-12T01:10:18Z",
       "sources": [
         {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+          "name": "SpaceNews",
+          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
         }
       ]
     }
