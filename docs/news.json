@@ -1,53 +1,113 @@
 {
-  "updated_at": "2026-12-13T09:49:03+00:00",
-  "model": "gemini:gemini-flash-latest",
+  "updated_at": "2026-12-16T09:58:03+00:00",
+  "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Electron | BlackSky Gen-3 6",
-    "net": "2026-12-13T12:45:00Z",
-    "provider": "Rocket Lab",
-    "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-    "status": "Go"
+    "name": "Kinetica 1 | 2 satellites",
+    "net": "2026-12-16T03:21:00Z",
+    "provider": "CAS Space",
+    "location": "Haiyang Oriental Spaceport",
+    "status": "Success"
   },
   "stories": [
     {
-      "title_th": "ESA ยืนยันเลื่อนการทดสอบบินจรวด Themis ออกไปจากปี 2026",
-      "summary_th": "องค์การอวกาศยุโรป (ESA) ยืนยันว่าการทดสอบบินครั้งแรกของยานทดสอบจรวดนำกลับมาใช้ใหม่ได้ Themis จะไม่เกิดขึ้นภายในปี 2026 โดยก่อนหน้านี้ ArianeGroup และ SSC Space มีแผนร่วมตัดสินใจก่อนสิ้นเดือนพฤศจิกายน ก่อนเข้าสู่ช่วงปิดทำการฤดูหนาว",
-      "category": "จรวดและการปล่อย",
-      "title_en": "ESA Confirms First Themis Flight Test Will Not Take Place in 2026",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Confirms-First-Themis-Flight-Test-Will-Not-Take-Place-in-2026.webp",
-      "published_at": "2026-12-12T06:00:24Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/esa-confirms-first-themis-flight-test-will-not-take-place-in-2026/"
-        }
-      ]
-    },
-    {
-      "title_th": "วุฒิสภาสหรัฐฯ ผ่านร่างงบประมาณชั่วคราว เลี่ยงชัตดาวน์รัฐบาล",
-      "summary_th": "วุฒิสภาสหรัฐฯ มีมติอนุมัติร่างกฎหมายงบประมาณชั่วคราว (CR) เพื่อจัดสรรงบประมาณดำเนินงานให้แก่รัฐบาลต่อเนื่องไปจนถึงวันที่ 19 มีนาคม 2027 ความเคลื่อนไหวนี้ช่วยหลีกเลี่ยงภาวะชัตดาวน์ของหน่วยงานรัฐบาลสหรัฐฯ ได้สำเร็จ",
-      "category": "อื่นๆ",
-      "title_en": "Shutdown Averted as Senate Approves CR Through March 19, 2027",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2024/11/John-Thune-240x300.jpg",
-      "published_at": "2026-12-12T03:58:54Z",
+      "title_th": "ESA ตัดสินใจประวัติศาสตร์ พัฒนาขีดความสามารถส่งมนุษย์สู่อวกาศเอง",
+      "summary_th": "ชาติสมาชิก ESA ทั้ง 23 ประเทศลงมติเห็นชอบในคำตัดสินประวัติศาสตร์ เพื่อพัฒนาความสามารถของตนเองในการส่งนักบินอวกาศขึ้นสู่อวกาศ โดยมีกำหนดการทดสอบครั้งสำคัญในปี 2028",
+      "category": "สำรวจอวกาศ",
+      "title_en": "ESA Makes “Historic Decision” For Future Spaceflight",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
+      "published_at": "2026-12-16T00:57:43Z",
       "sources": [
         {
           "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
+          "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+        },
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/"
         }
       ]
     },
     {
-      "title_th": "ผู้อำนวยการ SDA เผยก้าวต่อไปของ Space Development Agency",
-      "summary_th": "GP Sandhoo ผู้อำนวยการ Space Development Agency และ U.S. Space Force ได้ร่วมให้สัมภาษณ์ในรายการ Space Minds ที่งาน Spacepower ในเมืองออร์แลนโด เพื่อหารือถึงทิศทางการดำเนินงานและก้าวต่อไปของหน่วยงาน",
-      "category": "ดาวเทียม",
-      "title_en": "What comes next for the Space Development Agency",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&ssl=1",
-      "published_at": "2026-12-12T01:10:18Z",
+      "title_th": "SpaceX เตรียมปล่อยดาวเทียมให้กองทัพอวกาศสหรัฐฯ",
+      "summary_th": "ภารกิจ USSF-491 ของ SpaceX มีกำหนดปล่อยจรวด Falcon เพื่อส่งดาวเทียมเครือข่ายข้อมูลให้กับ U.S. Space Force จากฐานทัพอวกาศ Vandenberg",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
+      "published_at": "2026-12-16T00:39:49Z",
       "sources": [
         {
-          "name": "SpaceNews",
-          "url": "https://spacenews.com/what-comes-next-for-the-space-development-agency/"
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA เตรียมย้ายตำแหน่งยาน Dragon บน ISS",
+      "summary_th": "ลูกเรือ 4 คนบนสถานีอวกาศนานาชาติจะทำการย้ายยานอวกาศ Dragon ไปยังพอร์ตเทียบท่าอื่นในวันที่ 21 ธันวาคมนี้ เพื่อเคลียร์พื้นที่สำหรับปฏิบัติการในอนาคต",
+      "category": "สถานีอวกาศ",
+      "title_en": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg",
+      "published_at": "2026-12-15T18:21:41Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+        }
+      ]
+    },
+    {
+      "title_th": "ยาน IMAP ของ NASA เผยโครงสร้างใหม่บริเวณขอบระบบสุริยะ",
+      "summary_th": "ในช่วงหกเดือนแรกของภารกิจ ยาน IMAP สามารถค้นพบโครงสร้างใหม่และรายละเอียดเกี่ยวกับรูปร่างของเฮลิโอสเฟียร์ ซึ่งช่วยปกป้องระบบสุริยะจากรังสีอันตราย",
+      "category": "ดาราศาสตร์",
+      "title_en": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
+      "published_at": "2026-12-15T14:49:30Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+        }
+      ]
+    },
+    {
+      "title_th": "เลื่อนการทดสอบบินครั้งแรกของจรวด Callisto ไปปี 2028",
+      "summary_th": "JAXA ร่วมมือกับฝรั่งเศสและเยอรมนีในการเลื่อนเที่ยวบินทดสอบแรกของจรวดสาธิตการกลับมาใช้ใหม่ Callisto ไปเป็นช่วงไตรมาสที่สองของปี 2028 เนื่องจากต้องพัฒนาเพิ่มเติม",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
+      "published_at": "2026-12-15T06:00:49Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"
+        }
+      ]
+    },
+    {
+      "title_th": "คาซัคสถานเข้าร่วมข้อตกลง Artemis Accords อย่างเป็นทางการ",
+      "summary_th": "ประเทศคาซัคสถานซึ่งเป็นที่ตั้งของฐานปล่อยจรวดประวัติศาสตร์ Baikonur Cosmodrome ได้ตัดสินใจเข้าร่วมข้อตกลง Artemis Accords ในงานประชุมที่ไมอามี",
+      "category": "สำรวจอวกาศ",
+      "title_en": "Kazakhstan Joins the Artemis Accords",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg",
+      "published_at": "2026-12-14T23:41:13Z",
+      "sources": [
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/"
+        }
+      ]
+    },
+    {
+      "title_th": "โครงการสร้างสนามทดสอบและปล่อยจรวดในสเปนยังน่ากังขา",
+      "summary_th": "รัฐบาลภูมิภาค Castilla-La Mancha ของสเปนผลักดันโครงการสร้างสนามทดสอบและปล่อยจรวดมูลค่า 220 ล้านยูโร แต่ยังเผชิญข้อกังขาจาก ESA และบริษัท PLD Space",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
+      "published_at": "2026-12-16T06:00:24Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"
         }
       ]
     }
