@@ -1,113 +1,175 @@
 {
-  "updated_at": "2026-12-16T09:58:03+00:00",
-  "model": "gemini:gemini-flash-lite-latest",
+  "updated_at": "2026-12-19T01:43:47+00:00",
+  "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Kinetica 1 | 2 satellites",
-    "net": "2026-12-16T03:21:00Z",
-    "provider": "CAS Space",
-    "location": "Haiyang Oriental Spaceport",
+    "name": "Long March 6A | Yaogan 50-05",
+    "net": "2026-12-18T17:12:00Z",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "ESA ตัดสินใจประวัติศาสตร์ พัฒนาขีดความสามารถส่งมนุษย์สู่อวกาศเอง",
-      "summary_th": "ชาติสมาชิก ESA ทั้ง 23 ประเทศลงมติเห็นชอบในคำตัดสินประวัติศาสตร์ เพื่อพัฒนาความสามารถของตนเองในการส่งนักบินอวกาศขึ้นสู่อวกาศ โดยมีกำหนดการทดสอบครั้งสำคัญในปี 2028",
-      "category": "สำรวจอวกาศ",
-      "title_en": "ESA Makes “Historic Decision” For Future Spaceflight",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ESA-IMM26-press-release-300x166.jpg",
-      "published_at": "2026-12-16T00:57:43Z",
+      "title_th": "JWST เผยหลักฐานดาวฤกษ์ยุคแรกเริ่มของเอกภพ",
+      "summary_th": "กล้องโทรทรรศน์อวกาศ James Webb Space Telescope อาจค้นพบหลักฐานแรกของดาวฤกษ์ยุคแรกเริ่มที่สุดในเอกภพ หรือ Population III stars ซึ่งเป็นดาวฤกษ์บริสุทธิ์ที่ปราศจากธาตุที่หนักกว่าไฮโดรเจนและฮีเลียม ข้อมูลนี้นับเป็นหลักฐานโดยตรงที่นักดาราศาสตร์รอคอยมาอย่างยาวนานเกี่ยวกับดาวฤกษ์ที่เก่าแก่ที่สุด",
+      "category": "ดาราศาสตร์",
+      "title_en": "Evidence stacks up: Webb details some of first stars to form",
+      "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
+      "published_at": "2026-12-18T13:00:00Z",
       "sources": [
         {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/esa-makes-historic-decision-for-future-spaceflight/"
+          "name": "ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
         },
         {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/europes-bid-for-independent-human-spaceflight-faces-its-real-test-in-2028/"
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
         }
       ]
     },
     {
-      "title_th": "SpaceX เตรียมปล่อยดาวเทียมให้กองทัพอวกาศสหรัฐฯ",
-      "summary_th": "ภารกิจ USSF-491 ของ SpaceX มีกำหนดปล่อยจรวด Falcon เพื่อส่งดาวเทียมเครือข่ายข้อมูลให้กับ U.S. Space Force จากฐานทัพอวกาศ Vandenberg",
+      "title_th": "SpaceX ติดตั้งบูสเตอร์ Starship บนฐานปล่อยที่ฟลอริดาครั้งแรก",
+      "summary_th": "SpaceX ได้เคลื่อนย้ายบูสเตอร์ Starship ตัวแรกที่สร้างขึ้นสำหรับฐานปล่อยในรัฐฟลอริดา ไปยังฐานปล่อย Launch Complex 39A ที่ Kennedy Space Center เพื่อเตรียมพร้อมสำหรับการทดสอบ ซึ่งนับเป็นครั้งแรกที่มีการนำบูสเตอร์ Starship ไปยังฐานปล่อยนอกรัฐเท็กซัส",
       "category": "จรวดและการปล่อย",
-      "title_en": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
-      "published_at": "2026-12-16T00:39:49Z",
+      "title_en": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+      "published_at": "2026-12-18T02:17:01Z",
       "sources": [
         {
           "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
         }
       ]
     },
     {
-      "title_th": "NASA เตรียมย้ายตำแหน่งยาน Dragon บน ISS",
-      "summary_th": "ลูกเรือ 4 คนบนสถานีอวกาศนานาชาติจะทำการย้ายยานอวกาศ Dragon ไปยังพอร์ตเทียบท่าอื่นในวันที่ 21 ธันวาคมนี้ เพื่อเคลียร์พื้นที่สำหรับปฏิบัติการในอนาคต",
+      "title_th": "ESA ยกเลิกโมดูลเติมเชื้อเพลิงสำหรับสถานี Lunar Gateway",
+      "summary_th": "องค์การอวกาศยุโรปหรือ ESA ได้ปิดสัญญางานพัฒนาโมดูลเติมเชื้อเพลิงสำหรับสถานีอวกาศ Lunar Gateway ของ NASA เป็นที่เรียบร้อย นอกจากนี้ ESA ยังกำลังศึกษาความเป็นไปได้ในการนำโมดูลที่อยู่อาศัยไปปรับใช้สำหรับภารกิจบนพื้นผิวดวงจันทร์แทน",
       "category": "สถานีอวกาศ",
-      "title_en": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg",
-      "published_at": "2026-12-15T18:21:41Z",
+      "title_en": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
+      "published_at": "2026-12-18T06:00:27Z",
       "sources": [
         {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/"
         }
       ]
     },
     {
-      "title_th": "ยาน IMAP ของ NASA เผยโครงสร้างใหม่บริเวณขอบระบบสุริยะ",
-      "summary_th": "ในช่วงหกเดือนแรกของภารกิจ ยาน IMAP สามารถค้นพบโครงสร้างใหม่และรายละเอียดเกี่ยวกับรูปร่างของเฮลิโอสเฟียร์ ซึ่งช่วยปกป้องระบบสุริยะจากรังสีอันตราย",
-      "category": "ดาราศาสตร์",
-      "title_en": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg",
-      "published_at": "2026-12-15T14:49:30Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
-        }
-      ]
-    },
-    {
-      "title_th": "เลื่อนการทดสอบบินครั้งแรกของจรวด Callisto ไปปี 2028",
-      "summary_th": "JAXA ร่วมมือกับฝรั่งเศสและเยอรมนีในการเลื่อนเที่ยวบินทดสอบแรกของจรวดสาธิตการกลับมาใช้ใหม่ Callisto ไปเป็นช่วงไตรมาสที่สองของปี 2028 เนื่องจากต้องพัฒนาเพิ่มเติม",
+      "title_th": "จรวด Ariane 6 เตรียมปล่อยดาวเทียมอุตุนิยมวิทยา MetOp-SGB1",
+      "summary_th": "จรวด Ariane 6 มีกำหนดปล่อยดาวเทียมตรวจวัดสภาพอากาศ MetOp-SGB1 ของ EUMETSAT จากฐานปล่อยใน Kourou เฟรนช์เกียนา ขึ้นสู่วงโคจรขั้วโลก ภารกิจนี้นับเป็นดาวเทียมดวงที่สองในคู่แรกของโครงการกลุ่มดาวเทียม Metop Second Generation",
       "category": "จรวดและการปล่อย",
-      "title_en": "Inaugural Flight of Callisto Reusable Rocket Demonstrator Slips to 2028",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Inaugural-Flight-of-Callisto-Reusable-Rocket-Demonstrator-Slips-to-2028.webp",
-      "published_at": "2026-12-15T06:00:49Z",
+      "title_en": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+      "published_at": "2026-12-17T22:42:01Z",
       "sources": [
         {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/inaugural-flight-of-callisto-reusable-rocket-demonstrator-slips-to-2028/"
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
+        },
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
         }
       ]
     },
     {
-      "title_th": "คาซัคสถานเข้าร่วมข้อตกลง Artemis Accords อย่างเป็นทางการ",
-      "summary_th": "ประเทศคาซัคสถานซึ่งเป็นที่ตั้งของฐานปล่อยจรวดประวัติศาสตร์ Baikonur Cosmodrome ได้ตัดสินใจเข้าร่วมข้อตกลง Artemis Accords ในงานประชุมที่ไมอามี",
+      "title_th": "ภารกิจ Dragonfly ติดตั้งอุปกรณ์ตรวจวัดใหม่เตรียมสำรวจ Titan",
+      "summary_th": "อุปกรณ์ทางวิทยาศาสตร์ของภารกิจ Dragonfly ทยอยส่งมอบถึง Johns Hopkins APL โดยล่าสุดอุปกรณ์ DraGNS หรือ Dragonfly Gamma-ray and Neutron Spectrometer ได้รับการติดตั้งเข้ากับยานเป็นที่เรียบร้อย ทั้งนี้ Dragonfly มีกำหนดปล่อยตัวในเดือนกรกฎาคมเพื่อเดินทางไปสำรวจดวงจันทร์ Titan ของดาวเสาร์",
       "category": "สำรวจอวกาศ",
-      "title_en": "Kazakhstan Joins the Artemis Accords",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/Kazakhstan-Isaacman-Dec-13-26-300x182.jpg",
-      "published_at": "2026-12-14T23:41:13Z",
+      "title_en": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg",
+      "published_at": "2026-12-18T16:56:28Z",
       "sources": [
         {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/kazakhstan-joins-the-artemis-accords/"
+          "name": "NASA",
+          "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
         }
       ]
     },
     {
-      "title_th": "โครงการสร้างสนามทดสอบและปล่อยจรวดในสเปนยังน่ากังขา",
-      "summary_th": "รัฐบาลภูมิภาค Castilla-La Mancha ของสเปนผลักดันโครงการสร้างสนามทดสอบและปล่อยจรวดมูลค่า 220 ล้านยูโร แต่ยังเผชิญข้อกังขาจาก ESA และบริษัท PLD Space",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Is Spain’s €220M Alcaraz Testing and Launch Facility More Ambition than Reality?",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Is-Spains-220M-Euro-Alcaraz-Testing-and-Launch-Facility-More-Ambition-than-Reality.webp",
-      "published_at": "2026-12-16T06:00:24Z",
+      "title_th": "NASA ทดสอบการสื่อสารควอนตัมระหว่างเครื่องบินและภาคพื้นสำเร็จ",
+      "summary_th": "ผู้เชี่ยวชาญของ NASA ประสบความสำเร็จในการส่งอนุภาคแสงเดี่ยวระหว่างเครื่องบินและสถานีภาคพื้นดิน ซึ่งถือเป็นครั้งแรกสำหรับนักวิจัยในสหรัฐฯ การทดสอบที่ศูนย์ NASA’s Glenn Research Center นี้นับเป็นก้าวสำคัญสู่การเชื่อมโยงระบบอากาศยานเข้ากับเครือข่ายการสื่อสารเชิงควอนตัมที่มีความปลอดภัยสูง",
+      "category": "อื่นๆ",
+      "title_en": "NASA Takes Quantum Communications to Skies",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg",
+      "published_at": "2026-12-18T19:22:10Z",
       "sources": [
         {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/is-spains-e220m-alcaraz-testing-and-launch-facility-more-ambition-than-reality/"
+          "name": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA มอบทุนสนับสนุน 11 โครงการนวัตกรรมอวกาศล้ำยุคในโครงการ NIAC",
+      "summary_th": "โครงการ NIAC ของ NASA ได้คัดเลือก 11 ผลงานเพื่อรับทุนสนับสนุนวิจัยต่อยอดในระดับก้าวหน้า โดยมีแนวคิดที่หลากหลายตั้งแต่การบำบัดด้วยไมโทคอนเดรียเพื่อป้องกันรังสีในอวกาศลึก ไปจนถึงหุ่นยนต์กระโดดสำรวจดวงจันทร์ของดาวเสาร์ โครงการระยะยาวนี้มุ่งเน้นการให้ทุนแก่แนวคิดช่วงเริ่มต้นที่อาจพลิกโฉมภารกิจของ NASA ในอนาคต",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
+      "published_at": "2026-12-18T15:42:24Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/general/mitomars-phase-ii-targeted-mitochondria-replacement-therapy-to-boost-deep-space-endurance/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/exploring-venus-with-electrolysis-eve-2/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/a-lunar-long-baseline-optical-imaging-interferometer-artemis-enabled-stellar-imager-aesi/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เตรียมปล่อยดาวเทียม Amazon Leo ภารกิจที่สี่ด้วย Falcon 9",
+      "summary_th": "ภารกิจ Leo Falcon 4 มีกำหนดปล่อยตัวจากฐานปล่อย Pad 40 ที่ Cape Canaveral Space Force Station ด้วยจรวด Falcon 9 ของ SpaceX ภารกิจนี้นับเป็นการปล่อยดาวเทียม Amazon Leo ครั้งที่ 4 จากทั้งหมด 13 ครั้งที่ Amazon ได้ทำสัญญาจองไว้กับทาง SpaceX",
+      "category": "ดาวเทียม",
+      "title_en": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
+      "published_at": "2026-12-18T22:46:37Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
         }
       ]
     }
