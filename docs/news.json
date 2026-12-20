@@ -1,81 +1,87 @@
 {
-  "updated_at": "2026-12-19T01:43:47+00:00",
+  "updated_at": "2026-12-20T01:27:27+00:00",
   "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Long March 6A | Yaogan 50-05",
-    "net": "2026-12-18T17:12:00Z",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "location": "Taiyuan Satellite Launch Center, People's Republic of China",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-04)",
+    "net": "2026-12-19T11:18:00Z",
+    "provider": "SpaceX",
+    "location": "Cape Canaveral SFS, FL, USA",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "JWST เผยหลักฐานดาวฤกษ์ยุคแรกเริ่มของเอกภพ",
-      "summary_th": "กล้องโทรทรรศน์อวกาศ James Webb Space Telescope อาจค้นพบหลักฐานแรกของดาวฤกษ์ยุคแรกเริ่มที่สุดในเอกภพ หรือ Population III stars ซึ่งเป็นดาวฤกษ์บริสุทธิ์ที่ปราศจากธาตุที่หนักกว่าไฮโดรเจนและฮีเลียม ข้อมูลนี้นับเป็นหลักฐานโดยตรงที่นักดาราศาสตร์รอคอยมาอย่างยาวนานเกี่ยวกับดาวฤกษ์ที่เก่าแก่ที่สุด",
-      "category": "ดาราศาสตร์",
-      "title_en": "Evidence stacks up: Webb details some of first stars to form",
-      "image": "https://media.esa.int/global/public/common/image/2026/11/402477/image-thumb__402477__fit_large/weic2623a.e1f794fa.webp",
-      "published_at": "2026-12-18T13:00:00Z",
-      "sources": [
-        {
-          "name": "ESA",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/"
-        }
-      ]
-    },
-    {
-      "title_th": "SpaceX ติดตั้งบูสเตอร์ Starship บนฐานปล่อยที่ฟลอริดาครั้งแรก",
-      "summary_th": "SpaceX ได้เคลื่อนย้ายบูสเตอร์ Starship ตัวแรกที่สร้างขึ้นสำหรับฐานปล่อยในรัฐฟลอริดา ไปยังฐานปล่อย Launch Complex 39A ที่ Kennedy Space Center เพื่อเตรียมพร้อมสำหรับการทดสอบ ซึ่งนับเป็นครั้งแรกที่มีการนำบูสเตอร์ Starship ไปยังฐานปล่อยนอกรัฐเท็กซัส",
+      "title_th": "Starship Flight 16 ย้ายไป Pad 2 และทดสอบ Booster 24 สำเร็จ",
+      "summary_th": "SpaceX ได้นำบูสเตอร์ Super Heavy สองตัวขึ้นประจำการบนแท่นปล่อยจรวดทั้งสองฝั่งชายฝั่ง โดย Starship Flight 16 ย้ายไปยัง Pad 2 ขณะที่ Booster 24 ผ่านการทดสอบบรรจุเชื้อเพลิง (tanking test) ครั้งแรกที่ Pad 39A เรียบร้อยแล้ว",
       "category": "จรวดและการปล่อย",
-      "title_en": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
-      "published_at": "2026-12-18T02:17:01Z",
+      "title_en": "Starship Flight 16 moves to Pad 2 as Booster 24 completes first tanking test at 39A",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/b23-pad2-b24-lead.jpg",
+      "published_at": "2026-12-19T06:01:22Z",
       "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/"
-        }
-      ]
-    },
-    {
-      "title_th": "ESA ยกเลิกโมดูลเติมเชื้อเพลิงสำหรับสถานี Lunar Gateway",
-      "summary_th": "องค์การอวกาศยุโรปหรือ ESA ได้ปิดสัญญางานพัฒนาโมดูลเติมเชื้อเพลิงสำหรับสถานีอวกาศ Lunar Gateway ของ NASA เป็นที่เรียบร้อย นอกจากนี้ ESA ยังกำลังศึกษาความเป็นไปได้ในการนำโมดูลที่อยู่อาศัยไปปรับใช้สำหรับภารกิจบนพื้นผิวดวงจันทร์แทน",
-      "category": "สถานีอวกาศ",
-      "title_en": "ESA Cancels One Gateway Module and Explores Lunar Surface Role for Another",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-Cancels-One-Gateway-Module-and-Explores-Lunar-Surface-Role-for-Another.webp",
-      "published_at": "2026-12-18T06:00:27Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/esa-cancels-one-gateway-module-and-explores-lunar-surface-role-for-another/"
-        }
-      ]
-    },
-    {
-      "title_th": "จรวด Ariane 6 เตรียมปล่อยดาวเทียมอุตุนิยมวิทยา MetOp-SGB1",
-      "summary_th": "จรวด Ariane 6 มีกำหนดปล่อยดาวเทียมตรวจวัดสภาพอากาศ MetOp-SGB1 ของ EUMETSAT จากฐานปล่อยใน Kourou เฟรนช์เกียนา ขึ้นสู่วงโคจรขั้วโลก ภารกิจนี้นับเป็นดาวเทียมดวงที่สองในคู่แรกของโครงการกลุ่มดาวเทียม Metop Second Generation",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
-      "published_at": "2026-12-17T22:42:01Z",
-      "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/"
-        },
         {
           "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/ariane-6-metop-sgb1/"
+          "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/"
         }
       ]
     },
     {
-      "title_th": "ภารกิจ Dragonfly ติดตั้งอุปกรณ์ตรวจวัดใหม่เตรียมสำรวจ Titan",
-      "summary_th": "อุปกรณ์ทางวิทยาศาสตร์ของภารกิจ Dragonfly ทยอยส่งมอบถึง Johns Hopkins APL โดยล่าสุดอุปกรณ์ DraGNS หรือ Dragonfly Gamma-ray and Neutron Spectrometer ได้รับการติดตั้งเข้ากับยานเป็นที่เรียบร้อย ทั้งนี้ Dragonfly มีกำหนดปล่อยตัวในเดือนกรกฎาคมเพื่อเดินทางไปสำรวจดวงจันทร์ Titan ของดาวเสาร์",
+      "title_th": "วุฒิสภาสหรัฐฯ ผ่านร่างกฎหมายงบประมาณ NASA ปี 2026",
+      "summary_th": "วุฒิสภาสหรัฐฯ มีมติผ่านร่างกฎหมาย NASA Authorization Act of 2026 และส่งต่อให้ประธานาธิบดีลงนามรับรอง กฎหมายฉบับนี้มีเป้าหมายเพื่อสนับสนุนแผนงานของ NASA ในการส่งนักบินอวกาศกลับสู่ดวงจันทร์",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "SENATE CLEARS NASA AUTHORIZATION, NOW TO THE PRESIDENT",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/nasa-clears-House-Dec-16-26-300x163.jpg",
+      "published_at": "2026-12-19T04:14:01Z",
+      "sources": [
+        {
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/senate-clears-nasa-authorization-now-to-the-president/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เตรียมปล่อยดาวเทียม Amazon Leo จากฟลอริดา",
+      "summary_th": "SpaceX เตรียมปล่อยจรวด Falcon 9 ในภารกิจ Leo Falcon 4 เพื่อส่งดาวเทียมของ Amazon ขึ้นสู่อวกาศ ซึ่งถือเป็นภารกิจที่ 4 จากทั้งหมด 13 เที่ยวบินที่ Amazon จองไว้ โดยมีกำหนดการปล่อยจากแหลมคะแนเวอรัล รัฐฟลอริดา",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
+      "published_at": "2026-12-18T22:46:37Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA เตรียมทดสอบเทคโนโลยีเชื้อเพลิงไครโอเจนิกในอวกาศ",
+      "summary_th": "ภารกิจ Liquid Oxygen Flight Demonstration (LOXSAT) ที่พัฒนาร่วมกันระหว่าง Eta Space และ NASA เตรียมปล่อยสู่อวกาศจากนิวซีแลนด์ โหลดทดสอบนี้จะประเมินเทคโนโลยีการจัดการของเหลวอุณหภูมิต่ำยิ่งยวดในวงโคจรต่ำของโลกนาน 9 เดือนเพื่อสนับสนุนการสำรวจอวกาศลึก",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg",
+      "published_at": "2026-12-18T20:21:49Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA ประสบความสำเร็จในการสื่อสารควอนตัมทางอากาศ",
+      "summary_th": "ทีมนักวิจัยของ NASA ประสบความสำเร็จในการส่งอนุภาคแสงเดี่ยวระหว่างเครื่องบินและสถานีภาคพื้นดิน นับเป็นก้าวสำคัญครั้งแรกในสหรัฐฯ โดยการทดลองนี้จัดขึ้นที่ศูนย์วิจัย Glenn เพื่อมุ่งพัฒนาระบบการสื่อสารเชิงควอนตัมที่มีความปลอดภัยสูงระดับประเทศ",
+      "category": "ดาวเทียม",
+      "title_en": "NASA Takes Quantum Communications to Skies",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg",
+      "published_at": "2026-12-18T19:22:10Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
+        }
+      ]
+    },
+    {
+      "title_th": "ยาน Dragonfly ติดตั้งอุปกรณ์ตรวจวัดใหม่เตรียมสำรวจดวงจันทร์ไททัน",
+      "summary_th": "NASA ได้ติดตั้งอุปกรณ์ DraGNS หรือเครื่องสเปกโตรมิเตอร์รังสีแกมมาและนิวตรอน เข้ากับยาน Dragonfly เรียบร้อยแล้วที่ห้องปฏิบัติการ APL เพื่อเตรียมความพร้อมสำหรับภารกิจส่งยานโรเตอร์คราฟต์ไปสำรวจดวงจันทร์ไททันของดาวเสาร์ ซึ่งมีกำหนดการปล่อยตัวในเดือนกรกฎาคม",
       "category": "สำรวจอวกาศ",
       "title_en": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg",
@@ -88,22 +94,8 @@
       ]
     },
     {
-      "title_th": "NASA ทดสอบการสื่อสารควอนตัมระหว่างเครื่องบินและภาคพื้นสำเร็จ",
-      "summary_th": "ผู้เชี่ยวชาญของ NASA ประสบความสำเร็จในการส่งอนุภาคแสงเดี่ยวระหว่างเครื่องบินและสถานีภาคพื้นดิน ซึ่งถือเป็นครั้งแรกสำหรับนักวิจัยในสหรัฐฯ การทดสอบที่ศูนย์ NASA’s Glenn Research Center นี้นับเป็นก้าวสำคัญสู่การเชื่อมโยงระบบอากาศยานเข้ากับเครือข่ายการสื่อสารเชิงควอนตัมที่มีความปลอดภัยสูง",
-      "category": "อื่นๆ",
-      "title_en": "NASA Takes Quantum Communications to Skies",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg",
-      "published_at": "2026-12-18T19:22:10Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA มอบทุนสนับสนุน 11 โครงการนวัตกรรมอวกาศล้ำยุคในโครงการ NIAC",
-      "summary_th": "โครงการ NIAC ของ NASA ได้คัดเลือก 11 ผลงานเพื่อรับทุนสนับสนุนวิจัยต่อยอดในระดับก้าวหน้า โดยมีแนวคิดที่หลากหลายตั้งแต่การบำบัดด้วยไมโทคอนเดรียเพื่อป้องกันรังสีในอวกาศลึก ไปจนถึงหุ่นยนต์กระโดดสำรวจดวงจันทร์ของดาวเสาร์ โครงการระยะยาวนี้มุ่งเน้นการให้ทุนแก่แนวคิดช่วงเริ่มต้นที่อาจพลิกโฉมภารกิจของ NASA ในอนาคต",
+      "title_th": "NASA มอบทุนสนับสนุน 11 โครงการนวัตกรรมอวกาศล้ำยุค",
+      "summary_th": "โครงการ NIAC ของ NASA ประกาศคัดเลือก 11 โครงการวิจัยเพื่อรับเงินทุนสนับสนุนการพัฒนาแนวคิดอวกาศขั้นสูง ครอบคลุมตั้งแต่การบำบัดเซลล์เพื่อป้องกันรังสีสำหรับนักบินอวกาศ หุ่นยนต์กระโดดสำรวจดวงจันทร์เอนเซลาดัส ไปจนถึงสถาปัตยกรรมก่อสร้างโครงสร้างขนาดยักษ์ในวงโคจร",
       "category": "สำรวจอวกาศ",
       "title_en": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png",
@@ -160,16 +152,16 @@
       ]
     },
     {
-      "title_th": "SpaceX เตรียมปล่อยดาวเทียม Amazon Leo ภารกิจที่สี่ด้วย Falcon 9",
-      "summary_th": "ภารกิจ Leo Falcon 4 มีกำหนดปล่อยตัวจากฐานปล่อย Pad 40 ที่ Cape Canaveral Space Force Station ด้วยจรวด Falcon 9 ของ SpaceX ภารกิจนี้นับเป็นการปล่อยดาวเทียม Amazon Leo ครั้งที่ 4 จากทั้งหมด 13 ครั้งที่ Amazon ได้ทำสัญญาจองไว้กับทาง SpaceX",
-      "category": "ดาวเทียม",
-      "title_en": "Live coverage: SpaceX to launch Amazon Leo satellites from Florida",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
-      "published_at": "2026-12-18T22:46:37Z",
+      "title_th": "รัฐบาลสหราชอาณาจักรถือหุ้นท่าอวกาศยาน SaxaVord ราว 35%",
+      "summary_th": "รัฐมนตรีว่าการกระทรวงกิจการสกอตแลนด์เปิดเผยว่ารัฐบาลสหราชอาณาจักรถือหุ้นในท่าอวกาศยาน SaxaVord ประมาณ 35% ซึ่งข้อมูลนี้เปิดเผยหลังจากที่มีการลงทุนในสัดส่วนตราสารทุนมูลค่า 30 ล้านปอนด์ในโครงสร้างพื้นฐานดังกล่าว",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "UK Government’s Ownership Stake in SaxaVord Revealed to Be Around 35%",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Governments-Ownership-Stake-in-SaxaVord-Revealed-to-Be-Around-35-Percent.webp",
+      "published_at": "2026-12-19T06:00:22Z",
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/"
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/uk-governments-ownership-stake-in-saxavord-revealed-to-be-around-35/"
         }
       ]
     }
