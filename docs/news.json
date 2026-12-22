@@ -1,35 +1,87 @@
 {
-  "updated_at": "2026-12-21T01:33:55+00:00",
-  "model": "gemini:gemini-flash-lite-latest",
+  "updated_at": "2026-12-22T03:33:09+00:00",
+  "model": "gemini:gemini-flash-latest",
   "next_launch": {
-    "name": "Long March 8A | SatNet LEO Group TBD?",
-    "net": "2026-12-21T00:46:00Z",
-    "provider": "China Aerospace Science and Technology Corporation",
-    "location": "Wenchang Space Launch Site, People's Republic of China",
-    "status": "In Flight"
+    "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+    "net": "2026-12-21T18:37:00Z",
+    "provider": "ExPace",
+    "location": "Jiuquan Satellite Launch Center, People's Republic of China",
+    "status": "Success"
   },
   "stories": [
     {
-      "title_th": "SpaceX เตรียมปล่อย Starship Flight 16 พร้อมภารกิจกู้คืนจรวดเต็มรูปแบบ",
-      "summary_th": "SpaceX เตรียมปล่อย Starship Flight 16 จาก Starbase โดยมีแผนการจับยึดทั้งตัวจรวดส่วนบนและบูสเตอร์เช่นเดียวกับภารกิจที่ผ่านมา การปล่อยจรวดมีกำหนดการในช่วงบ่ายของวันที่ 20 ธันวาคม",
+      "title_th": "SpaceX ปล่อย Starship เที่ยวบินที่ 16 พร้อมนำบูสเตอร์กลับมาลงจอด",
+      "summary_th": "ยาน Starship ของ SpaceX ทะยานขึ้นจาก Starbase รัฐเท็กซัส ในเที่ยวบินทดสอบครั้งที่ 16 เพื่อโคจรรอบโลกตามแผน 22 ชั่วโมง โดยส่วนบูสเตอร์สามารถบินกลับมาลงจอดเพื่อคีบจับได้สำเร็จ",
       "category": "จรวดและการปล่อย",
-      "title_en": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
-      "published_at": "2026-12-20T14:24:25Z",
+      "title_en": "Starship Flight 16 Lifts Off, Booster Returns for a Catch",
+      "image": "https://spacepolicyonline.com/wp-content/uploads/2025/08/Starship-with-dimensions-IFT10-276x300.png",
+      "published_at": "2026-12-21T22:43:02Z",
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"
-        },
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-catch-ship-booster/"
+          "name": "SpacePolicyOnline.com",
+          "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
         }
       ]
     },
     {
-      "title_th": "Arianespace เตรียมปล่อยดาวเทียม Metop-SGB1",
-      "summary_th": "Arianespace เตรียมถ่ายทอดสดการปล่อยดาวเทียม Metop-SGB1 จากยุโรปสเปซพอร์ตในเฟรนช์เกียนา หลังแก้ไขปัญหาเกี่ยวกับระบบภาคพื้นดินเรียบร้อยแล้ว ดาวเทียมดวงนี้เป็นดาวเทียมวงโคจรขั้วโลกดวงที่สองในคู่ดาวเทียมสำหรับติดตามสภาพอากาศและผลกระทบต่อภูมิอากาศ",
+      "title_th": "SpaceX เคลื่อนย้าย Super Heavy สู่ฐานปล่อย LC-39A ในฟลอริดา",
+      "summary_th": "จรวด Super Heavy Booster 24 เดินทางถึงฐานปล่อย Launch Complex 39A ณ Kennedy Space Center รัฐฟลอริดาแล้ว เพื่อเตรียมทดสอบขั้นต้นก่อนการปล่อย Starship ครั้งแรกจากฐานปล่อยแห่งนี้",
+      "category": "จรวดและการปล่อย",
+      "title_en": "SpaceX Super Heavy Booster Heads to Launch Pad",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+      "published_at": "2026-12-21T19:56:24Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA มอบสัญญา 160 ล้านดอลลาร์ ขยายการพัฒนาฐานบนดวงจันทร์",
+      "summary_th": "NASA มอบสัญญามูลค่าประมาณ 160 ล้านดอลลาร์แก่ Voyager Technologies เพื่อขนส่งอุปกรณ์ LID-1 ไปยังขั้วใต้ของดวงจันทร์ โครงการนี้พัฒนาโดย Northrop Grumman ซึ่งเป็นส่วนหนึ่งของระยะแรกในการสร้าง Moon Base",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA Awards Contracts to Expand Moon Base Development",
+      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
+      "published_at": "2026-12-21T22:06:50Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+        }
+      ]
+    },
+    {
+      "title_th": "ปิดฉากภารกิจ 25 ปี ยาน Mars Odyssey ส่งภาพสุดท้ายของดาวอังคาร",
+      "summary_th": "ยานสำรวจ 2001 Mars Odyssey ของ NASA สิ้นสุดภารกิจลงอย่างเป็นทางการเมื่อวันที่ 7 ธันวาคม เนื่องจากเชื้อเพลิงขับดันใกล้หมด โดยยานได้ส่งภาพหลุมอุกกาบาตชุดสุดท้ายกลับมาหลังจากทำแผนที่พื้นผิวดาวอังคารยาวนานถึง 25 ปี",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+      "published_at": "2026-12-21T16:36:57Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+        }
+      ]
+    },
+    {
+      "title_th": "ESA เตรียมเปิดโครงการประกวดแบบแคปซูลส่งนักบินอวกาศของยุโรป",
+      "summary_th": "องค์การอวกาศยุโรปหรือ ESA เตรียมเปิดรับข้อเสนอโครงการออกแบบเบื้องต้นสำหรับแคปซูลขนส่งลูกเรือของยุโรปเร็วสุดในเดือนกุมภาพันธ์ 2027 โดยประเทศสมาชิกได้ตกลงจัดสรรงบประมาณ 100 ล้านยูโร เพื่อสนับสนุนการศึกษาและพัฒนาเทคโนโลยีนี้",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "ESA to Launch European Crew Capsule Call as Early as February 2027",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/ESA-to-Launch-European-Crew-Capsule-Call-as-Early-as-February-2027.webp",
+      "published_at": "2026-12-21T06:00:03Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/esa-to-launch-european-crew-capsule-call-as-early-as-february-2027/"
+        }
+      ]
+    },
+    {
+      "title_th": "Arianespace เตรียมส่งดาวเทียมตรวจสภาพอากาศ Metop-SGB1 สู่วงโคจร",
+      "summary_th": "Arianespace พร้อมปล่อยดาวเทียม Metop-SGB1 จากท่าอวกาศยานยุโรปในเฟรนช์เกียนา หลังจากแก้ไขปัญหาระบบภาคพื้นดินเสร็จสิ้น ดาวเทียมดวงนี้เป็นดวงที่สองในชุดดาวเทียมวงโคจรขั้วโลกเพื่อตรวจวัดสภาพอากาศและผลกระทบต่อภูมิอากาศ",
       "category": "ดาวเทียม",
       "title_en": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
@@ -38,6 +90,34 @@
         {
           "name": "Spaceflight Now",
           "url": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/"
+        }
+      ]
+    },
+    {
+      "title_th": "ข้อมูลจากกล้อง Hubble ช่วยไขปริศนาโครงสร้างดาวเคราะห์แคระ Haumea",
+      "summary_th": "นักวิทยาศาสตร์ใช้ข้อมูลจากกล้องโทรทรรศน์อวกาศ Hubble เพื่อช่วยคลี่คลายปริศนาเกี่ยวกับโครงสร้างภายในของดาวเคราะห์แคระทรงไข่ Haumea การค้นพบนี้ช่วยให้นักดาราศาสตร์เข้าใจลักษณะทางกายภาพอันซับซ้อนของวัตถุในระบบสุริยะชั้นนอกได้ดียิ่งขึ้น",
+      "category": "ดาราศาสตร์",
+      "title_en": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif",
+      "published_at": "2026-12-21T15:00:28Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA เผยวิธีบังคับยาน LRO ปฏิบัติภารกิจหลายทศวรรษด้วยเชื้อเพลิงถังเดียว",
+      "summary_th": "ยานสำรวจดวงจันทร์ LRO ของ NASA สามารถลดการจุดเครื่องยนต์ขับดันในการปรับทิศทางสำคัญซึ่งเคยเป็นจุดที่ใช้เชื้อเพลิงมากที่สุด เทคนิคใหม่นี้ช่วยประหยัดเชื้อเพลิงและเปิดทางให้ยานสามารถปฏิบัติภารกิจได้อย่างยาวนานหลายทศวรรษ",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png",
+      "published_at": "2026-12-21T20:28:21Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/"
         }
       ]
     }
