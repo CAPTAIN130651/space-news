@@ -1,151 +1,143 @@
 {
-  "updated_at": "2026-12-23T02:56:55+00:00",
+  "updated_at": "2026-12-25T02:46:55+00:00",
   "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Soyuz 2.1b/Fregat | Kosmos (EKS 7/Tundra 7?)",
-    "net": "2026-12-22T21:00:00Z",
-    "provider": "Russian Space Forces",
-    "location": "Plesetsk Cosmodrome, Russian Federation",
-    "status": "Go"
+    "name": "Long March 2C | Yaogan 51-01 to 03",
+    "net": "2026-12-24T14:27:00Z",
+    "provider": "China Aerospace Science and Technology Corporation",
+    "location": "Xichang Satellite Launch Center, People's Republic of China",
+    "status": "Success"
   },
   "stories": [
     {
-      "title_th": "SpaceX ประสบความสำเร็จในการกู้คืนทั้ง Starship และ Booster ในเที่ยวบินที่ 16",
-      "summary_th": "SpaceX สร้างประวัติศาสตร์หน้าใหม่ด้วยการจับทั้งจรวด Super Heavy booster และยาน Starship ภาคพื้นผิวสำเร็จในการบินทดสอบครั้งที่ 16 แสดงให้เห็นถึงศักยภาพในการนำกลับมาใช้ใหม่ได้อย่างเต็มรูปแบบ",
+      "title_th": "SpaceX สร้างประวัติศาสตร์ความสำเร็จด้วย Starship จรวดกู้คืนได้เต็มรูปแบบลำแรก",
+      "summary_th": "SpaceX ประสบความสำเร็จในการนำทุกท่อนของจรวด orbital-class กลับมาใช้งานใหม่ได้ทั้งหมดเป็นครั้งแรก ความสำเร็จของ Starship นี้ถือเป็นก้าวสำคัญที่จะช่วยสนับสนุนภารกิจสำรวจดวงจันทร์ของ NASA และเตรียมพร้อมสำหรับภารกิจ Starlink ในปี 2027",
       "category": "จรวดและการปล่อย",
-      "title_en": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
-      "published_at": "2026-12-22T23:26:38Z",
+      "title_en": "Humanity now has its first Fully Recoverable Rocket",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-23-22-33-47-937.jpg",
+      "published_at": "2026-12-23T22:36:15Z",
       "sources": [
-        {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
-        },
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/starship-demonstrates-full-reusability-on-flight-16/"
-        },
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/starship-flight-16-lifts-off-booster-returns-for-a-catch/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เตรียมจัดเดินอวกาศฉุกเฉินซ่อมระบบความเย็นสถานีอวกาศ ISS",
-      "summary_th": "NASA ประกาศแผนการเดินอวกาศอย่างน้อยสองครั้งเพื่อแก้ไขปัญหาระบบทำความเย็นภายนอกของสถานีอวกาศ ISS ที่ขัดข้องอย่างกะทันหันเมื่อวันที่ 21 ธันวาคมที่ผ่านมา เพื่อฟื้นฟูการทำงานของระบบควบคุมอุณหภูมิ",
-      "category": "สถานีอวกาศ",
-      "title_en": "Sudden ISS Cooling Loop Failure Prompts At Least Two EVAs This Week",
-      "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/ISS-thermal-control-system-233x300.jpg",
-      "published_at": "2026-12-22T23:20:54Z",
-      "sources": [
-        {
-          "name": "SpacePolicyOnline.com",
-          "url": "https://spacepolicyonline.com/news/sudden-iss-cooling-loop-failure-prompts-at-least-two-evas-this-week/"
-        },
-        {
-          "name": "Arstechnica",
-          "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
-        },
         {
           "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/iss-coolant-loop-1226/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เตรียมนำจรวด SLS สำหรับภารกิจ Artemis III ไปทดสอบที่ฐานปล่อย",
-      "summary_th": "NASA กำลังเตรียมความพร้อมสำหรับภารกิจ Artemis III โดยการเคลื่อนย้ายจรวด SLS ไปยัง Launch Pad 39B ที่ Kennedy Space Center เพื่อทำการทดสอบการเติมเชื้อเพลิง",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg",
-      "published_at": "2026-12-22T22:28:49Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เผยภาพรวมปี 2026 เป็นปีแห่งความสำเร็จทางวิทยาศาสตร์ประวัติศาสตร์",
-      "summary_th": "ปี 2026 ถือเป็นปีประวัติศาสตร์ของ NASA ตั้งแต่ความสำเร็จของภารกิจ Artemis II ที่พา 4 นักบินอวกาศเดินทางรอบดวงจันทร์ ไปจนถึงการเปิดตัวกล้องโทรทรรศน์ Nancy Grace Roman Space Telescope และแผนการสร้างฐานบนดวงจันทร์",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20260828-admin-0036large.jpg",
-      "published_at": "2026-12-22T20:29:55Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
-        },
-        {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เผยภาพกาแล็กซี Large Magellanic Cloud จากกล้อง Roman",
-      "summary_th": "กล้องโทรทรรศน์อวกาศ Nancy Grace Roman Space Telescope ได้บันทึกภาพความสวยงามของกาแล็กซี Large Magellanic Cloud ซึ่งเผยให้เห็นความคมชัดและศักยภาพอันโดดเด่นของตัวกล้อง",
-      "category": "ดาราศาสตร์",
-      "title_en": "Space Out in the Large Magellanic Cloud",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
-      "published_at": "2026-12-22T15:57:10Z",
-      "sources": [
-        {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/"
+          "url": "https://www.nasaspaceflight.com/2026/12/humanity-fully-recoverable-rocket/"
         },
         {
           "name": "Space Scout",
-          "url": "https://www.spacescout.info/2026/12/nasa-reflects-on-romans-first-light/"
+          "url": "https://www.spacescout.info/2026/12/starship-achieves-primary-goal-with-first-fully-recovered-flight/"
+        },
+        {
+          "name": "Arstechnica",
+          "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/"
         }
       ]
     },
     {
-      "title_th": "รัฐบาลสหราชอาณาจักรยืนยันไม่เข้าร่วมโครงการดาวเทียม IRIS2 ของ EU",
-      "summary_th": "รัฐบาลสหราชอาณาจักรประกาศยืนยันว่าจะไม่เข้าร่วมโครงการสื่อสารดาวเทียมความปลอดภัย IRIS2 มูลค่า 1.56 หมื่นล้านยูโรของสหภาพยุโรป แม้ทางองค์การอวกาศยุโรปจะยินดีต้อนรับก็ตาม",
-      "category": "ดาวเทียม",
-      "title_en": "UK Government Confirms It Has No Plans to Join EU’s IRIS2 Programme",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Confirms-It-Has-No-Plans-to-Join-EUs-IRIS2-Programme.webp",
-      "published_at": "2026-12-22T06:00:50Z",
+      "title_th": "นักบินอวกาศ NASA เดินทางอวกาศฉุกเฉินซ่อมแซมปั๊มความเย็น ISS",
+      "summary_th": "นักบินอวกาศสองคนต้องปฏิบัติภารกิจเดินอวกาศฉุกเฉินในช่วงวันคริสต์มาสอีฟเพื่อเปลี่ยนปั๊มแอมโมเนียที่ล้มเหลว หลังจากระบบทำความเย็นหลักของ International Space Station ขัดข้อง เพื่อป้องกันไม่ให้อุปกรณ์อิเล็กทรอนิกส์เกิดภาวะความร้อนสูงเกินไป",
+      "category": "สถานีอวกาศ",
+      "title_en": "Emergency spacewalk begins to replace failed space station coolant pump",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
+      "published_at": "2026-12-24T13:35:32Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/"
+        }
+      ]
+    },
+    {
+      "title_th": "Curiosity สร้างสถิติโรเวอร์ทำหน้าที่บนดาวอังคารยาวนานที่สุด",
+      "summary_th": "ยานสำรวจ Curiosity ของ NASA ทำลายสถิติกลายเป็นภารกิจบนพื้นผิวดาวอังคารที่ปฏิบัติงานยาวนานที่สุด ด้วยระยะเวลา 5,112 sols นับตั้งแต่ลงจอดในหลุมอุกกาบาต Gale เมื่อปี 2012 พร้อมทั้งเตรียมวางแผนกิจกรรมช่วงวันหยุดยาวส่งท้ายปี",
+      "category": "สำรวจอวกาศ",
+      "title_en": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_ncam_NLB_851051066EDR_F1271740NCAM00269M_.JPG",
+      "published_at": "2026-12-23T22:42:08Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA เผยแผนพัฒนาฐานบนดวงจันทร์และโครงการโดรน MoonFall",
+      "summary_th": "NASA ได้เผยแพร่เอกสารแผนงานจากฐานบนดวงจันทร์สู่ดาวอังคาร พร้อมระบุช่องว่างทางเทคโนโลยีสำหรับการสำรวจ นอกจากนี้ Jet Propulsion Laboratory ยังกำลังพัฒนาภารกิจโดรน MoonFall เพื่อส่งไปสำรวจบริเวณขั้วใต้ของดวงจันทร์อีกด้วย",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA outlines Moon Base to Mars plans in documentation; identifies technology gaps for lunar exploration",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/072A8A90-8A98-4A41-BF80-EA93C8FFB30C.jpeg",
+      "published_at": "2026-12-24T20:30:53Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/moon-base-update-1226/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+        }
+      ]
+    },
+    {
+      "title_th": "กล้อง Hubble พบดาวฤกษ์กำลังดึงบรรยากาศจากดาวเคราะห์ดวงอื่น",
+      "summary_th": "นักดาราศาสตร์ใช้กล้องโทรทรรศน์อวกาศ Hubble ค้นพบดาวเคราะห์ดวงหนึ่งที่บรรยากาศกำลังถูกดึงออกและถูกส่งเข้าไปยังดาวฤกษ์แม่ด้วยสนามแม่เหล็กของตัวดาวฤกษ์เอง",
+      "category": "ดาราศาสตร์",
+      "title_en": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg",
+      "published_at": "2026-12-24T10:00:00Z",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+        }
+      ]
+    },
+    {
+      "title_th": "รัฐมนตรีอวกาศฝรั่งเศสประหลาดใจกับการปลด CEO ของ MaiaSpace",
+      "summary_th": "Philippe Baptiste รัฐมนตรีอวกาศของฝรั่งเศส แสดงความประหลาดใจต่อการปลด Yohann Leroy ออกจากตำแหน่ง CEO ของ MaiaSpace อย่างกะทันหันโดย ArianeGroup พร้อมเตือนไม่ให้บริษัทแม่สร้างภาระให้กับบริษัทสตาร์ทอัพด้วยกระบวนการองค์กรที่ซับซ้อนเกินไป",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "French Space Minister Surprised by Abrupt Removal of MaiaSpace CEO",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/French-Space-Minister-Surprised-by-Abrupt-Removal-of-MaiaSpace-CEO.webp",
+      "published_at": "2026-12-24T06:00:24Z",
       "sources": [
         {
           "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/uk-government-confirms-it-has-no-plans-to-join-eus-iris2-programme/"
+          "url": "https://europeanspaceflight.com/french-space-minister-surprised-by-abrupt-removal-of-maiaspace-ceo/"
         }
       ]
     },
     {
-      "title_th": "NASA มอบสัญญาพัฒนาโครงสร้างพื้นฐานฐานบนดวงจันทร์",
-      "summary_th": "NASA มอบสัญญามูลค่าประมาณ 160 ล้านดอลลาร์ให้กับ Voyager Technologies เพื่อส่งมอบและทดสอบเพย์โหลด LID-1 ไปยังขั้วใต้ของดวงจันทร์ ซึ่งเป็นส่วนหนึ่งของเฟสแรกในการพัฒนาฐานบนดวงจันทร์",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA Awards Contracts to Expand Moon Base Development",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg",
-      "published_at": "2026-12-21T22:06:50Z",
+      "title_th": "SpaceX แจงรายละเอียดข้อจำกัดการใช้งาน Starlink ในยูเครน",
+      "summary_th": "SpaceX ระบุว่ากองทัพอากาศสหรัฐฯ เห็นชอบกับข้อจำกัดการใช้งานอินเทอร์เน็ต Starlink สำหรับการสื่อสารโดรนของยูเครนแล้ว หลังเผชิญกับการตรวจสอบจากสภาคองเกรส",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/spacex-starshield-1763068255.jpg",
+      "published_at": "2026-12-23T21:00:50Z",
       "sources": [
         {
-          "name": "NASA",
-          "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
+          "name": "Arstechnica",
+          "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
         }
       ]
     },
     {
-      "title_th": "ยาน 2001 Mars Odyssey ของ NASA สิ้นสุดภารกิจสำรวจดาวอังคาร",
-      "summary_th": "ยานอวกาศ 2001 Mars Odyssey สิ้นสุดภารกิจลงหลังจากปฏิบัติงานทำแผนที่น้ำแข็งและองค์ประกอบพื้นผิวของดาวอังคารมาอย่างยาวนานถึง 25 ปี เนื่องจากเชื้อเพลิงใกล้หมด",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
-      "published_at": "2026-12-21T16:36:57Z",
+      "title_th": "ภาพถ่ายดาราศาสตร์ประจำวันเผยกระจุกดาวต้นไม้วันคริสต์มาส",
+      "summary_th": "ภาพถ่ายดาราศาสตร์ประจำวันของ NASA เผยภาพกระจุกดาวที่ปรากฏในลักษณะคล้ายต้นไม้วันคริสต์มาส ซึ่งบันทึกได้ในย่านรังสีเอกซ์ ผสมผสานข้อมูลจากกล้องโทรทรรศน์อวกาศและกล้องภาคพื้นดิน",
+      "category": "ดาราศาสตร์",
+      "title_en": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg",
+      "published_at": "2026-12-24T05:05:00Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/"
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
         }
       ]
     }
