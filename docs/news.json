@@ -1,39 +1,103 @@
 {
-  "updated_at": "2026-12-27T01:56:04+00:00",
+  "updated_at": "2026-12-29T04:26:46+00:00",
   "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Soyuz 2.1b/Fregat | Kosmos 2626? (EKS 7/Tundra 7)",
-    "net": "2026-12-26T03:30:00Z",
-    "provider": "Russian Space Forces",
-    "location": "Plesetsk Cosmodrome, Russian Federation",
+    "name": "Vega-C | IRIDE 1",
+    "net": "2026-12-28T09:44:25Z",
+    "provider": "Avio S.p.A",
+    "location": "Guiana Space Centre, French Guiana",
     "status": "Success"
   },
   "stories": [
     {
-      "title_th": "SpaceX เตรียมปล่อยดาวเทียม Starlink 27 ดวงจากฐานทัพอวกาศ Vandenberg",
-      "summary_th": "SpaceX มีกำหนดการปล่อยจรวด Falcon 9 เพื่อส่งดาวเทียม Starlink เพิ่มเติมอีก 27 ดวงจากฐานทัพอวกาศ Vandenberg ในวันเสาร์นี้ หลังจากก่อนหน้านี้ต้องเลื่อนกำหนดการเนื่องจากปัญหาเครื่องบินล้ำน่านฟ้าและช่วงวันหยุดเทศกาล",
-      "category": "จรวดและการปล่อย",
-      "title_en": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
-      "published_at": "2026-12-26T16:07:23Z",
+      "title_th": "นานาชาติร่วมลงนาม Artemis Accords เพิ่มขึ้น มุ่งสำรวจดวงจันทร์",
+      "summary_th": "NASA เผยว่าจะมีชาติทั่วโลกเข้าร่วมข้อตกลง Artemis Accords ถึง 40% ของประเทศทั้งหมด เพื่อขับเคลื่อนการสำรวจอวกาศอย่างโปร่งใสและมีความรับผิดชอบ การเติบโตนี้ทำให้ประเทศราวสองในสามที่เป็นภาคีสนธิสัญญาอวกาศปี 1967 ได้ลงนามในข้อตกลงนี้ด้วย",
+      "category": "สำรวจอวกาศ",
+      "title_en": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
+      "published_at": "2026-12-28T20:58:44Z",
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+          "name": "NASA",
+          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
         }
       ]
     },
     {
-      "title_th": "ภาพดาราศาสตร์ประจำวัน: Starry Night โดย Jean-François Millet",
-      "summary_th": "ภาพดาราศาสตร์ประจำวัน (APOD) นำเสนอภาพผลงานศิลปะ Starry Night ของ Jean-François Millet ซึ่งมาพร้อมกับคำอธิบายสั้นๆ จากนักดาราศาสตร์มืออาชีพ เพื่อให้ผู้สนใจได้ร่วมสำรวจความงดงามของจักรวาล",
+      "title_th": "จรวด Vega C ปล่อยดาวเทียมเรดาร์สัญชาติอิตาลีสำเร็จ",
+      "summary_th": "บริษัท Avio ของอิตาลีประสบความสำเร็จในการปล่อยจรวด Vega C ซึ่งเป็นการทำภารกิจสุดท้ายของปี 2026 เพื่อนำดาวเทียมถ่ายภาพเรดาร์สัญชาติอิตาลี 6 ดวงขึ้นสู่วงโคจร สำหรับโครงการสังเกตการณ์โลก IRIDE",
+      "category": "จรวดและการปล่อย",
+      "title_en": "Avio’s Vega C launches all-Italian radar constellation",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-scaled.jpg",
+      "published_at": "2026-12-28T16:38:40Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
+        },
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/"
+        }
+      ]
+    },
+    {
+      "title_th": "กล้อง James Webb เผยภาพกระจุกดาว NGC 602",
+      "summary_th": "กล้องโทรทรรศน์อวกาศ James Webb บันทึกภาพกระจุกดาว NGC 602 ในเมฆแมกเจลแลนน้อย บริเวณนี้เริ่มต้นกระบวนการก่อตัวดาวฤกษ์เมื่อประมาณ 8 ล้านปีก่อน หลังจากการชนกันของก๊าซไฮโดรเจนสองเปลือก",
       "category": "ดาราศาสตร์",
-      "title_en": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg",
-      "published_at": "2026-12-26T05:05:00Z",
+      "title_en": "Webb Telescope Brings Hidden Stars to Light",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg",
+      "published_at": "2026-12-28T15:13:01Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+          "url": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/"
+        }
+      ]
+    },
+    {
+      "title_th": "สเปนเดินหน้าแผนสร้าง Alcaraz Space Lab มูลค่า 220 ล้านยูโร",
+      "summary_th": "รัฐบาลภูมิภาคกัสติยา-ลาแมนชา ประกาศสนับสนุนโครงการพัฒนา Alcaraz Space Lab มูลค่า 220 ล้านยูโรในประเทศสเปน โดยมีการตรวจสอบคำถามเกี่ยวกับความเป็นไปได้ทางการเงินและทางเทคนิคของโครงการ",
+      "category": "ธุรกิจอวกาศ",
+      "title_en": "Q&A: The Man Behind Spain’s Proposed €220 Million Alcaraz Space Lab",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Q-and-A-The-Man-Behind-Spains-Proposed-220-Million-Euro-Alcaraz-Space-Lab.webp",
+      "published_at": "2026-12-28T06:30:54Z",
+      "sources": [
+        {
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/qa-the-man-behind-spains-proposed-e220-million-alcaraz-space-lab/"
+        }
+      ]
+    },
+    {
+      "title_th": "NASA เตรียมทดสอบ SLS สำหรับภารกิจ Artemis III",
+      "summary_th": "NASA วางแผนเคลื่อนย้ายจรวด Space Launch System (SLS) สำหรับภารกิจ Artemis III ไปยังฐานปล่อย 39B เพื่อทำการทดสอบต่อไป",
+      "category": "จรวดและการปล่อย",
+      "title_en": "SLS Short Stack primed for 39B testing ahead of Artemis III",
+      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-28-04-42-45-753.jpg",
+      "published_at": "2026-12-28T04:44:00Z",
+      "sources": [
+        {
+          "name": "NASASpaceflight",
+          "url": "https://www.nasaspaceflight.com/2026/12/sls-short-stack-39b-testing-artemis-iii/"
+        }
+      ]
+    },
+    {
+      "title_th": "นักบินอวกาศเดินอวกาศซ่อมแซมระบบหล่อเย็นสำเร็จ",
+      "summary_th": "นักบินอวกาศของ NASA และองค์การอวกาศแคนาดาปฏิบัติภารกิจเดินอวกาศเพื่อแก้ไขแคลมป์ที่ติดอยู่ จนสามารถเปลี่ยนปั๊มสำรองและแก้ปัญหาที่ขัดขวางการซ่อมแซมระบบหล่อเย็นบนสถานีอวกาศได้สำเร็จ",
+      "category": "สถานีอวกาศ",
+      "title_en": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Menon-Arm.jpg",
+      "published_at": "2026-12-27T21:16:14Z",
+      "sources": [
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+        },
+        {
+          "name": "Spaceflight Now",
+          "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
         }
       ]
     }
