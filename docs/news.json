@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-30T03:01:28+00:00",
+  "updated_at": "2026-12-31T03:07:31+00:00",
   "model": "gemini:gemini-flash-lite-latest",
   "next_launch": {
-    "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-    "net": "2027-01-02T17:38:00Z",
+    "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+    "net": "2027-01-07T23:49:00Z",
     "provider": "SpaceX",
-    "location": "Vandenberg SFB, CA, USA",
-    "status": "Go"
+    "location": "Cape Canaveral SFS, FL, USA",
+    "status": "TBC"
   },
   "stories": [
     {
-      "title_th": "นักบินอวกาศซ่อมแซมระบบทำความเย็นบน ISS สำเร็จ",
-      "summary_th": "นักบินอวกาศจาก NASA และ Canadian Space Agency เสร็จสิ้นภารกิจเดินอวกาศครั้งที่สามเพื่อเปลี่ยนปั๊มสารทำความเย็นแอมโมเนียตัวใหม่ ส่งผลให้ระบบ Cooling Loop B ภายนอกสถานีอวกาศนานาชาติกลับมาใช้งานได้เต็มรูปแบบอีกครั้ง",
+      "title_th": "นักบินอวกาศซ่อมแซมระบบความเย็นของสถานีอวกาศสำเร็จ",
+      "summary_th": "นักบินอวกาศจาก NASA และ Canadian Space Agency เสร็จสิ้นภารกิจเดินอวกาศครั้งที่สามเพื่อติดตั้งปั๊มสารทำความเย็นตัวใหม่ ส่งผลให้ระบบ Cooling Loop B ภายนอกสถานีอวกาศกลับมาใช้งานได้เต็มรูปแบบอีกครั้ง",
       "category": "สถานีอวกาศ",
       "title_en": "ISS Cooling Loop B Back in Operation",
       "image": "https://spacepolicyonline.com/wp-content/uploads/2026/12/eva-4-300x168.jpg",
@@ -32,8 +32,26 @@
       ]
     },
     {
-      "title_th": "SpaceX เปิดตัว Lunarlink เครือข่ายดาวเทียม 605 ดวงสำหรับดวงจันทร์",
-      "summary_th": "SpaceX ได้เปิดตัว Lunarlink กลุ่มดาวเทียมมากถึง 605 ดวง ซึ่งออกแบบมาเพื่อให้บริการสื่อสารความเร็วสูงสำหรับดวงจันทร์และพื้นที่รอบดวงจันทร์",
+      "title_th": "ความคืบหน้าภารกิจ Artemis III ของ NASA",
+      "summary_th": "จรวด SLS สำหรับภารกิจ Artemis III ถูกเคลื่อนย้ายไปยังฐานปล่อยเพื่อเตรียมการทดสอบการเติมเชื้อเพลิงในเดือนมกราคมนี้ ก่อนที่ภารกิจจะส่งนักบินอวกาศไปทดสอบการเชื่อมต่อในวงโคจรโลกล้ำต่ำต่อไป",
+      "category": "สำรวจอวกาศ",
+      "title_en": "SLS for Artemis III Heads to Pad for Testing",
+      "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
+      "published_at": "2026-12-29T18:21:04Z",
+      "sources": [
+        {
+          "name": "Space Scout",
+          "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"
+        },
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+        }
+      ]
+    },
+    {
+      "title_th": "SpaceX เผยแผนสร้างเครือข่ายดาวเทียม Lunarlink บนดวงจันทร์",
+      "summary_th": "SpaceX เปิดตัวโครงการ Lunarlink ซึ่งเป็นกลุ่มดาวเทียมจำนวนสูงสุด 605 ดวง ออกแบบมาเพื่อให้บริการเครือข่ายอินเทอร์เน็ตความเร็วสูงสำหรับดวงจันทร์และพื้นที่รอบดวงจันทร์",
       "category": "ธุรกิจอวกาศ",
       "title_en": "SpaceX unveils 605-satellite Lunarlink network for Moon and cislunar space",
       "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/NSF-2026-12-29-22-30-32-365.jpg",
@@ -46,22 +64,22 @@
       ]
     },
     {
-      "title_th": "จรวด SLS สำหรับภารกิจ Artemis III เคลื่อนย้ายสู่ฐานยิงเพื่อทดสอบ",
-      "summary_th": "จรวด SLS ถูกเคลื่อนย้ายออกจาก Vehicle Assembly Building ไปยังฐานยิงเพื่อเตรียมพร้อมสำหรับการทดสอบการเติมเชื้อเพลิงในช่วงต้นเดือนมกราคมนี้",
-      "category": "จรวดและการปล่อย",
-      "title_en": "SLS for Artemis III Heads to Pad for Testing",
-      "image": "https://i0.wp.com/www.spacescout.info/wp-content/uploads/2026/12/nick-wide-vab-scaled.jpg",
-      "published_at": "2026-12-29T18:21:04Z",
+      "title_th": "รัฐบาลสหราชอาณาจักรยังไม่รับประกันความปลอดภัยการเข้าถึง Starshield",
+      "summary_th": "รัฐบาลสหราชอาณาจักรระบุว่าไม่มีการให้หลักประกันเฉพาะเจาะจงว่าการเข้าถึงบริการดาวเทียม Starshield ของ SpaceX จะไม่ถูกจำกัด โดยบริการดังกล่าวทำสัญญาภายใต้ข้อกำหนดและเงื่อนไขมาตรฐานของ SpaceX",
+      "category": "ดาวเทียม",
+      "title_en": "UK Government Offers No Assurances That Its Access to Starshield Won’t Be Restricted",
+      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/UK-Government-Offers-No-Assurances-That-Its-Access-to-Starshield-Wont-Be-Restricted.webp",
+      "published_at": "2026-12-30T07:29:00Z",
       "sources": [
         {
-          "name": "Space Scout",
-          "url": "https://www.spacescout.info/2026/12/sls-for-artemis-iii-heads-to-pad-for-testing/"
+          "name": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/uk-government-offers-no-assurances-that-its-access-to-starshield-wont-be-restricted/"
         }
       ]
     },
     {
-      "title_th": "SpaceX เตรียมปล่อยจรวด Falcon 9 ส่งดาวเทียมให้ U.S. Space Force",
-      "summary_th": "ภารกิจ USSF-494 จะใช้จรวด Falcon 9 ส่งดาวเทียมสำหรับเครือข่าย Space Data Network Backbone ของ U.S. Space Force ออกจากฐานปล่อยที่ Vandenberg Space Force Base",
+      "title_th": "SpaceX เตรียมปล่อยจรวด Falcon 9 ส่งดาวเทียมให้ USSF",
+      "summary_th": "ภารกิจ USSF-494 มีกำหนดการปล่อยจากฐานทัพอวกาศ Vandenberg โดยใช้จรวด Falcon 9 เพื่อนำส่งดาวเทียมสนับสนุนกลุ่มดาวเทียม Space Data Network Backbone ของ U.S. Space Force",
       "category": "จรวดและการปล่อย",
       "title_en": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
@@ -74,8 +92,8 @@
       ]
     },
     {
-      "title_th": "เผยภาพกลุ่มก๊าซและฝุ่นใน Orion A จากกล้องโทรทรรศน์อวกาศ",
-      "summary_th": "ภาพใหม่ของ Orion A กลุ่มก๊าซและฝุ่นระหว่างดวงดาวขนาดใหญ่ เผยให้เห็นดาวฤกษ์เกิดใหม่ที่ปล่อยรังสีเอกซ์และลมดาวฤกษ์ออกมา บันทึกโดย Chandra X-ray Observatory และ XMM-Newton ของ ESA",
+      "title_th": "เผยภาพถ่ายกลุ่มดาวเคราะห์และฝุ่นใน Orion A",
+      "summary_th": "ภาพถ่ายจากกล้องโทรทรรศน์ X-ray Chandra และ XMM-Newton เผยให้เห็นกลุ่มก๊าซและฝุ่นระหว่างดวงดาวใน Orion A ซึ่งเป็นสถานที่สำคัญสำหรับการก่อตัวของดาวฤกษ์วัยอ่อน",
       "category": "ดาราศาสตร์",
       "title_en": "Dramatic, Colorful Scene in Orion A",
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg",
@@ -88,48 +106,16 @@
       ]
     },
     {
-      "title_th": "สกอตแลนด์คัดเลือกผู้ดำเนินกิจการและเดินหน้าสร้าง Spaceport 1",
-      "summary_th": "สภาท้องถิ่นของ Western Isles ในสกอตแลนด์ได้เลือกผู้ประมูลที่ต้องการเพื่อดำเนินกิจการสิ่งอำนวยความสะดวกในการปล่อยจรวด Spaceport 1 พร้อมทั้งเปิดรับข้อเสนอสำหรับการก่อสร้างในระยะสุดท้าย",
-      "category": "ธุรกิจอวกาศ",
-      "title_en": "Scotland Reaches Milestone in Development of Spaceport 1 Launch Facility",
-      "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Scotland-Reaches-Milestone-in-Development-of-Spaceport-1-Launch-Facility.webp",
-      "published_at": "2026-12-29T07:57:26Z",
-      "sources": [
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/scotland-reaches-milestone-in-development-of-spaceport-1-launch-facility/"
-        }
-      ]
-    },
-    {
-      "title_th": "NASA เผยชาติต่างๆ ร่วมลงนาม Artemis Accords เพิ่มขึ้นต่อเนื่อง",
-      "summary_th": "NASA ก้าวเข้าสู่ปี 2027 โดยมีชาติทั่วโลกถึง 40% ทำงานร่วมกันผ่านความตกลง Artemis Accords เพื่อส่งเสริมการสำรวจอวกาศอย่างโปร่งใสและปลอดภัย",
-      "category": "สำรวจอวกาศ",
-      "title_en": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg",
-      "published_at": "2026-12-28T20:58:44Z",
+      "title_th": "ภาพถ่ายมุมสูงเมืองชิคาโกจากสถานีอวกาศนานาชาติ",
+      "summary_th": "ภาพถ่ายจากสถานีอวกาศนานาชาติเมื่อวันที่ 16 ธันวาคม 2026 เผยให้เห็นภูมิทัศน์ที่ปกคลุมด้วยหิมะรอบเมืองชิคาโกและทะเลสาบมิชิแกน",
+      "category": "สถานีอวกาศ",
+      "title_en": "Snowy Chicago",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg",
+      "published_at": "2026-12-30T16:33:12Z",
       "sources": [
         {
           "name": "NASA",
-          "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
-        }
-      ]
-    },
-    {
-      "title_th": "จรวด Vega C ปล่อยกลุ่มดาวเทียมเรดาร์ของอิตาลีสำเร็จ",
-      "summary_th": "บริษัท Avio ของอิตาลีประสบความสำเร็จในการส่งดาวเทียมเรดาร์ 6 ดวงขึ้นสู่วงโคจรในภารกิจสุดท้ายของปี 2026 สำหรับโครงการสังเกตการณ์โลก IRIDE ของรัฐบาลอิตาลี",
-      "category": "ดาวเทียม",
-      "title_en": "Avio’s Vega C launches all-Italian radar constellation",
-      "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/12/Render-of-an-IRIDE-Nimbus-Satellite-in-orbit-ASI-scaled.jpg",
-      "published_at": "2026-12-28T16:38:40Z",
-      "sources": [
-        {
-          "name": "NASASpaceflight",
-          "url": "https://www.nasaspaceflight.com/2026/12/vega-c-iride/"
-        },
-        {
-          "name": "European Spaceflight",
-          "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/"
+          "url": "https://www.nasa.gov/image-article/snowy-chicago/"
         }
       ]
     }
